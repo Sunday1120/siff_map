@@ -24,10 +24,6 @@ jobs:
           cache: npm
           cache-dependency-path: preview/package-lock.json
       - run: npm ci
-      - run: npm run import:excel
-      - run: npm run precompute:commute
-        env:
-          AMAP_API_MOCK: "true"
       - run: npm run validate:data
       - run: npm test
       - run: npm run build
