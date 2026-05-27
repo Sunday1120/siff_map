@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+preview/.env
+preview/.env.local
+preview/.env.*.local
+node_modules/
+preview/node_modules/
+dist/
+preview/dist/
+run-logs/
+preview/run-logs/
+高德api.txt

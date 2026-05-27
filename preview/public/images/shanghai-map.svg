@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">上海影院分布地图底图</title>
+  <desc id="desc">用于上影节影院点位展示的上海中心城区示意地图。</desc>
+  <defs>
+    <pattern id="minor-grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#c3cfbf" stroke-width="1" opacity=".45" />
+    </pattern>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#88c4cf" />
+      <stop offset=".55" stop-color="#5eafc3" />
+      <stop offset="1" stop-color="#3e92ad" />
+    </linearGradient>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#31584d" flood-opacity=".16" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#dbe5d4" />
+  <rect width="1200" height="900" fill="url(#minor-grid)" />
+
+  <g filter="url(#soft-shadow)">
+    <path d="M68 85 348 54 478 162 427 341 235 356 82 263Z" fill="#e8d9b8" stroke="#b9ac8d" stroke-width="3" />
+    <path d="M356 58 683 83 721 289 542 389 430 333 482 164Z" fill="#c8ddb8" stroke="#a5bc96" stroke-width="3" />
+    <path d="M719 89 1058 87 1140 282 1034 452 811 380 724 288Z" fill="#d7cda9" stroke="#b4a889" stroke-width="3" />
+    <path d="M88 365 430 340 541 392 471 570 250 602 81 511Z" fill="#c9d9c1" stroke="#aab99f" stroke-width="3" />
+    <path d="M546 394 811 385 1034 456 981 667 724 678 470 573Z" fill="#e6d3ac" stroke="#b9a780" stroke-width="3" />
+    <path d="M83 521 250 608 469 578 722 683 669 838 302 842 86 742Z" fill="#d7dec5" stroke="#b1b99e" stroke-width="3" />
+    <path d="M729 685 981 672 1125 776 1070 856 669 842Z" fill="#c1d7bf" stroke="#9eb79c" stroke-width="3" />
+  </g>
+
+  <path
+    d="M710 0C681 74 664 133 680 202c18 77 89 111 109 184 21 79-43 131-41 210 2 93 89 136 128 203 22 38 33 71 37 101h146c-8-49-28-94-59-137-42-59-115-99-120-166-5-70 57-125 37-204-20-83-97-116-115-188-14-55 8-127 51-205Z"
+    fill="url(#river)"
+    opacity=".9"
+  />
+  <path
+    d="M732 0C707 76 699 133 717 190c25 78 92 108 111 180 21 78-45 138-39 219 6 91 92 134 128 200 22 41 31 77 34 111"
+    fill="none"
+    stroke="#e6f6f8"
+    stroke-width="5"
+    stroke-linecap="round"
+    opacity=".72"
+  />
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M80 277C226 254 363 258 511 311c179 63 325 67 505 19" stroke="#fff6df" stroke-width="18" opacity=".88" />
+    <path d="M109 704C263 629 452 607 642 653c145 35 279 91 414 154" stroke="#fff6df" stroke-width="16" opacity=".86" />
+    <path d="M178 104C257 244 324 378 360 536c25 111 27 201 16 299" stroke="#fff6df" stroke-width="15" opacity=".82" />
+    <path d="M1047 114C944 229 880 365 862 509c-16 126 5 232 53 329" stroke="#fff6df" stroke-width="15" opacity=".82" />
+    <path d="M126 284C265 262 402 271 516 313c173 64 325 67 500 19" stroke="#c19a55" stroke-width="3" opacity=".52" />
+    <path d="M138 698C292 628 467 615 641 657c145 35 270 86 389 144" stroke="#c19a55" stroke-width="3" opacity=".52" />
+    <path d="M182 120C256 250 320 389 354 534c24 103 27 198 16 293" stroke="#c19a55" stroke-width="3" opacity=".48" />
+    <path d="M1037 133C940 246 887 371 868 510c-16 118 5 221 50 315" stroke="#c19a55" stroke-width="3" opacity=".48" />
+  </g>
+
+  <g fill="#59604c" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" opacity=".82">
+    <text x="194" y="221" font-size="34">普陀</text>
+    <text x="458" y="231" font-size="34">静安</text>
+    <text x="897" y="226" font-size="34">杨浦</text>
+    <text x="235" y="483" font-size="34">徐汇</text>
+    <text x="548" y="515" font-size="34">黄浦</text>
+    <text x="305" y="746" font-size="34">闵行</text>
+    <text x="868" y="755" font-size="34">浦东</text>
+  </g>
+
+  <g fill="#1b6b83" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" opacity=".8">
+    <text x="782" y="470" transform="rotate(67 782 470)">黄浦江</text>
+  </g>
+
+  <g fill="#31584d" opacity=".72">
+    <circle cx="557" cy="453" r="8" />
+    <circle cx="510" cy="397" r="5" />
+    <circle cx="641" cy="431" r="5" />
+    <circle cx="462" cy="506" r="5" />
+    <circle cx="712" cy="606" r="6" />
+  </g>
+</svg>

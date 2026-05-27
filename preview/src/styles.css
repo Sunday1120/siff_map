@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #efe6d4;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family:
+    "Noto Serif SC",
+    "Source Han Serif SC",
+    "Songti SC",
+    "Microsoft YaHei",
+    serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.amap-cinema-marker {
+  display: flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid #ffffff;
+  border-radius: 999px;
+  background: #2d6b80;
+  box-shadow: 0 10px 24px rgb(36 25 20 / 24%);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.amap-cinema-marker--selected {
+  background: #1d6f63;
+  box-shadow:
+    0 0 0 4px rgb(242 207 101 / 80%),
+    0 12px 28px rgb(36 25 20 / 28%);
+}
+
+.amap-cinema-marker--saved {
+  background: #c63d2b;
+}

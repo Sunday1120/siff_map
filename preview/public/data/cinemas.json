@@ -1,0 +1,933 @@
+[
+  {
+    "cinemaCode": "cinema_1",
+    "sourceId": 1,
+    "name": "上海大光明电影院",
+    "district": "黄浦区",
+    "address": "南京西路216号",
+    "fullAddress": "上海市黄浦区南京西路216号",
+    "aliases": [
+      "上海大光明电影院",
+      "大光明电影院",
+      "上海大光明电影院"
+    ],
+    "lat": 31.232991,
+    "lng": 121.471272,
+    "amapPoiId": "310101",
+    "scheduleCount": 102,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_2",
+    "sourceId": 2,
+    "name": "上海和平影都",
+    "district": "黄浦区",
+    "address": "西藏中路290号",
+    "fullAddress": "上海市黄浦区西藏中路290号",
+    "aliases": [
+      "上海和平影都",
+      "和平影都",
+      "上海和平影都"
+    ],
+    "lat": 31.232706,
+    "lng": 121.476082,
+    "amapPoiId": "310101",
+    "scheduleCount": 68,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_3",
+    "sourceId": 3,
+    "name": "兰心大戏院",
+    "district": "黄浦区",
+    "address": "茂名南路57号",
+    "fullAddress": "上海市黄浦区茂名南路57号",
+    "aliases": [
+      "兰心大戏院",
+      "兰心大戏院",
+      "兰心大戏院"
+    ],
+    "lat": 31.220895,
+    "lng": 121.460422,
+    "amapPoiId": "310101",
+    "scheduleCount": 40,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_4",
+    "sourceId": 4,
+    "name": "黄浦剧场",
+    "district": "黄浦区",
+    "address": "北京东路780号",
+    "fullAddress": "上海市黄浦区北京东路780号",
+    "aliases": [
+      "黄浦剧场",
+      "黄浦剧场",
+      "黄浦剧场"
+    ],
+    "lat": 31.238417,
+    "lng": 121.475593,
+    "amapPoiId": "310101",
+    "scheduleCount": 28,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_5",
+    "sourceId": 5,
+    "name": "UME影城（上海新天地店）",
+    "district": "黄浦区",
+    "address": "兴业路123弄6号楼新天地时尚L座5楼",
+    "fullAddress": "上海市黄浦区兴业路123弄6号楼新天地时尚L座5楼",
+    "aliases": [
+      "UME影城（上海新天地店）",
+      "UME影城（上海新天地店）",
+      "UME影城（上海新天地店）"
+    ],
+    "lat": 31.218174,
+    "lng": 121.474826,
+    "amapPoiId": "310101",
+    "scheduleCount": 40,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_6",
+    "sourceId": 6,
+    "name": "上海科技影城",
+    "district": "黄浦区",
+    "address": "南昌路59号3楼",
+    "fullAddress": "上海市黄浦区南昌路59号3楼",
+    "aliases": [
+      "上海科技影城",
+      "科技影城",
+      "上海科技影城"
+    ],
+    "lat": 31.21818,
+    "lng": 121.466759,
+    "amapPoiId": "310101",
+    "scheduleCount": 23,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_7",
+    "sourceId": 7,
+    "name": "国泰电影院",
+    "district": "黄浦区",
+    "address": "淮海中路870号",
+    "fullAddress": "上海市黄浦区淮海中路870号",
+    "aliases": [
+      "国泰电影院",
+      "国泰电影院",
+      "国泰电影院"
+    ],
+    "lat": 31.217954,
+    "lng": 121.461389,
+    "amapPoiId": "310101",
+    "scheduleCount": 27,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_8",
+    "sourceId": 8,
+    "name": "博悦汇影城（BFC外滩金融中心店）",
+    "district": "黄浦区",
+    "address": "中山东二路BFC金融中心北区B1层",
+    "fullAddress": "上海市黄浦区中山东二路BFC金融中心北区B1层",
+    "aliases": [
+      "博悦汇影城（BFC外滩金融中心店）",
+      "博悦汇影城（BFC外滩金融中心店）",
+      "博悦汇影城（BFC外滩金融中心店）"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_9",
+    "sourceId": 9,
+    "name": "白玉兰剧场",
+    "district": "黄浦区",
+    "address": "重庆南路308号",
+    "fullAddress": "上海市黄浦区重庆南路308号",
+    "aliases": [
+      "白玉兰剧场",
+      "白玉兰剧场",
+      "白玉兰剧场"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_10",
+    "sourceId": 10,
+    "name": "上海艺海剧院",
+    "district": "静安区",
+    "address": "江宁路466号",
+    "fullAddress": "上海市静安区江宁路466号",
+    "aliases": [
+      "上海艺海剧院",
+      "艺海剧院",
+      "上海艺海剧院"
+    ],
+    "lat": 31.235073,
+    "lng": 121.452228,
+    "amapPoiId": "310106",
+    "scheduleCount": 39,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_11",
+    "sourceId": 11,
+    "name": "久事上海商城剧院",
+    "district": "静安区",
+    "address": "南京西路1376号4楼",
+    "fullAddress": "上海市静安区南京西路1376号4楼",
+    "aliases": [
+      "久事上海商城剧院",
+      "久事上海商城剧院",
+      "久事上海商城剧院"
+    ],
+    "lat": 31.22681,
+    "lng": 121.451874,
+    "amapPoiId": "310106",
+    "scheduleCount": 41,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_12",
+    "sourceId": 12,
+    "name": "沪北电影院",
+    "district": "静安区",
+    "address": "洛川东路500号",
+    "fullAddress": "上海市静安区洛川东路500号",
+    "aliases": [
+      "沪北电影院",
+      "沪北电影院",
+      "沪北电影院"
+    ],
+    "lat": 31.268295,
+    "lng": 121.458646,
+    "amapPoiId": "310106",
+    "scheduleCount": 42,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_13",
+    "sourceId": 13,
+    "name": "寰映影城（大融城店）",
+    "district": "静安区",
+    "address": "沪太路1111弄10号1号楼3层",
+    "fullAddress": "上海市静安区沪太路1111弄10号1号楼3层",
+    "aliases": [
+      "寰映影城（大融城店）",
+      "寰映影城（大融城店）",
+      "寰映影城（大融城店）"
+    ],
+    "lat": 31.279698,
+    "lng": 121.426285,
+    "amapPoiId": "310106",
+    "scheduleCount": 12,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_14",
+    "sourceId": 14,
+    "name": "佰映三克映画",
+    "district": "静安区",
+    "address": "江宁路699号MOHO Mall地下1层60B",
+    "fullAddress": "上海市静安区江宁路699号MOHO Mall地下1层60B",
+    "aliases": [
+      "佰映三克映画",
+      "佰映三克映画",
+      "佰映三克映画"
+    ],
+    "lat": 31.237571,
+    "lng": 121.448666,
+    "amapPoiId": "310106",
+    "scheduleCount": 35,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_15",
+    "sourceId": 15,
+    "name": "上海美琪大戏院",
+    "district": "静安区",
+    "address": "江宁路66号",
+    "fullAddress": "上海市静安区江宁路66号",
+    "aliases": [
+      "上海美琪大戏院",
+      "美琪大戏院",
+      "上海美琪大戏院"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_16",
+    "sourceId": 16,
+    "name": "上海百美汇影城（静安嘉里中心店）",
+    "district": "静安区",
+    "address": "南京西路1551号嘉里中心N4-01",
+    "fullAddress": "上海市静安区南京西路1551号嘉里中心N4-01",
+    "aliases": [
+      "上海百美汇影城（静安嘉里中心店）",
+      "百美汇影城（静安嘉里中心店）",
+      "上海百美汇影城（静安嘉里中心店）"
+    ],
+    "lat": 31.223978,
+    "lng": 121.449833,
+    "amapPoiId": "310106",
+    "scheduleCount": 31,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_17",
+    "sourceId": 17,
+    "name": "天山电影院-宛平剧院影城",
+    "district": "徐汇区",
+    "address": "中山南二路859号",
+    "fullAddress": "上海市徐汇区中山南二路859号",
+    "aliases": [
+      "天山电影院-宛平剧院影城",
+      "天山电影院-宛平剧院影城",
+      "天山电影院-宛平剧院影城"
+    ],
+    "lat": 31.185071,
+    "lng": 121.451169,
+    "amapPoiId": "310104",
+    "scheduleCount": 40,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_18",
+    "sourceId": 18,
+    "name": "SFC上影影城（港汇永华IMAX激光店）",
+    "district": "徐汇区",
+    "address": "虹桥路1号6层616/6M01",
+    "fullAddress": "上海市徐汇区虹桥路1号6层616/6M01",
+    "aliases": [
+      "SFC上影影城（港汇永华IMAX激光店）",
+      "SFC上影影城（港汇永华IMAX激光店）",
+      "SFC上影上影影城（港汇永华IMAX激光店）"
+    ],
+    "lat": 31.194985,
+    "lng": 121.436656,
+    "amapPoiId": "310104",
+    "scheduleCount": 40,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_19",
+    "sourceId": 19,
+    "name": "朵云轩杜比全景声影城",
+    "district": "徐汇区",
+    "address": "天钥桥路1188号5楼",
+    "fullAddress": "上海市徐汇区天钥桥路1188号5楼",
+    "aliases": [
+      "朵云轩杜比全景声影城",
+      "朵云轩杜比全景声影城",
+      "朵云轩杜比全景声影城"
+    ],
+    "lat": 31.174642,
+    "lng": 121.447236,
+    "amapPoiId": "310104",
+    "scheduleCount": 46,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_20",
+    "sourceId": 20,
+    "name": "上海百丽宫影城（环贸IAPM店）",
+    "district": "徐汇区",
+    "address": "淮海中路999号L6-601",
+    "fullAddress": "上海市徐汇区淮海中路999号L6-601",
+    "aliases": [
+      "上海百丽宫影城（环贸IAPM店）",
+      "百丽宫影城（环贸IAPM店）",
+      "上海百丽宫影城（环贸IAPM店）"
+    ],
+    "lat": 31.215569,
+    "lng": 121.458139,
+    "amapPoiId": "310104",
+    "scheduleCount": 32,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_21",
+    "sourceId": 21,
+    "name": "SFC动漫主题影院（美罗城店）",
+    "district": "徐汇区",
+    "address": "肇嘉浜路1111号美罗城5楼",
+    "fullAddress": "上海市徐汇区肇嘉浜路1111号美罗城5楼",
+    "aliases": [
+      "SFC动漫主题影院（美罗城店）",
+      "SFC动漫主题影院（美罗城店）",
+      "SFC上影动漫主题影院（美罗城店）"
+    ],
+    "lat": 31.193311,
+    "lng": 121.439673,
+    "amapPoiId": "310104",
+    "scheduleCount": 33,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_22",
+    "sourceId": 22,
+    "name": "CMG融媒影城",
+    "district": "徐汇区",
+    "address": "龙文路19号1-4层",
+    "fullAddress": "上海市徐汇区龙文路19号1-4层",
+    "aliases": [
+      "CMG融媒影城",
+      "CMG融媒影城",
+      "CMG融媒影城"
+    ],
+    "lat": 31.160088,
+    "lng": 121.462672,
+    "amapPoiId": "310104",
+    "scheduleCount": 48,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_23",
+    "sourceId": 23,
+    "name": "上海影城SHO",
+    "district": "长宁区",
+    "address": "新华路160号",
+    "fullAddress": "上海市长宁区新华路160号",
+    "aliases": [
+      "上海影城SHO",
+      "影城SHO",
+      "上海影城SHO"
+    ],
+    "lat": 31.202305,
+    "lng": 121.429665,
+    "amapPoiId": "310105",
+    "scheduleCount": 149,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_24",
+    "sourceId": 24,
+    "name": "天山电影院-虹桥艺术中心旗舰店",
+    "district": "长宁区",
+    "address": "天山路888号",
+    "fullAddress": "上海市长宁区天山路888号",
+    "aliases": [
+      "天山电影院-虹桥艺术中心旗舰店",
+      "天山电影院-虹桥艺术中心旗舰店",
+      "天山电影院-虹桥艺术中心旗舰店"
+    ],
+    "lat": 31.211743,
+    "lng": 121.403976,
+    "amapPoiId": "310105",
+    "scheduleCount": 81,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_25",
+    "sourceId": 25,
+    "name": "上海百丽宫影城（长宁来福士店）",
+    "district": "长宁区",
+    "address": "长宁路1123号长宁来福士东楼7层",
+    "fullAddress": "上海市长宁区长宁路1123号长宁来福士东楼7层",
+    "aliases": [
+      "上海百丽宫影城（长宁来福士店）",
+      "百丽宫影城（长宁来福士店）",
+      "上海百丽宫影城（长宁来福士店）"
+    ],
+    "lat": 31.216358,
+    "lng": 121.414394,
+    "amapPoiId": "310105",
+    "scheduleCount": 55,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_26",
+    "sourceId": 26,
+    "name": "曹杨影城",
+    "district": "普陀区",
+    "address": "兰溪路125号2楼",
+    "fullAddress": "上海市普陀区兰溪路125号2楼",
+    "aliases": [
+      "曹杨影城",
+      "曹杨影城",
+      "曹杨影城"
+    ],
+    "lat": 31.229229,
+    "lng": 121.403627,
+    "amapPoiId": "310107",
+    "scheduleCount": 46,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_27",
+    "sourceId": 27,
+    "name": "万达影城（五角场万达广场IMAX店）",
+    "district": "杨浦区",
+    "address": "国宾路58号五角场万达商业广场3层",
+    "fullAddress": "上海市杨浦区国宾路58号五角场万达商业广场3层",
+    "aliases": [
+      "万达影城（五角场万达广场IMAX店）",
+      "万达影城（五角场万达广场IMAX店）",
+      "万达影城（五角场万达广场IMAX店）"
+    ],
+    "lat": 31.303979,
+    "lng": 121.506943,
+    "amapPoiId": "310110",
+    "scheduleCount": 8,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_28",
+    "sourceId": 28,
+    "name": "SFC上影影城（国华广场店）",
+    "district": "杨浦区",
+    "address": "三门路99号B区415室",
+    "fullAddress": "上海市杨浦区三门路99号B区415室",
+    "aliases": [
+      "SFC上影影城（国华广场店）",
+      "SFC上影影城（国华广场店）",
+      "SFC上影上影影城（国华广场店）"
+    ],
+    "lat": 31.311881,
+    "lng": 121.512629,
+    "amapPoiId": "310110",
+    "scheduleCount": 25,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_29",
+    "sourceId": 29,
+    "name": "沪东工人文化宫东宫影剧院",
+    "district": "杨浦区",
+    "address": "平凉路1500号",
+    "fullAddress": "上海市杨浦区平凉路1500号",
+    "aliases": [
+      "沪东工人文化宫东宫影剧院",
+      "沪东工人文化宫东宫影剧院",
+      "沪东工人文化宫东宫影剧院"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_30",
+    "sourceId": 30,
+    "name": "CGV影城（白玉兰广场IMAX店）",
+    "district": "虹口区",
+    "address": "东长治路588号白玉兰广场商业裙房3层11号铺位",
+    "fullAddress": "上海市虹口区东长治路588号白玉兰广场商业裙房3层11号铺位",
+    "aliases": [
+      "CGV影城（白玉兰广场IMAX店）",
+      "CGV影城（白玉兰广场IMAX店）",
+      "CGV影城（白玉兰广场IMAX店）"
+    ],
+    "lat": 31.248543,
+    "lng": 121.498514,
+    "amapPoiId": "310109",
+    "scheduleCount": 25,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_31",
+    "sourceId": 31,
+    "name": "寰映影城（太阳宫店）",
+    "district": "虹口区",
+    "address": "瑞虹路181号瑞虹天地太阳宫L4-C-1",
+    "fullAddress": "上海市虹口区瑞虹路181号瑞虹天地太阳宫L4-C-1",
+    "aliases": [
+      "寰映影城（太阳宫店）",
+      "寰映影城（太阳宫店）",
+      "寰映影城（太阳宫店）"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_32",
+    "sourceId": 32,
+    "name": "临港演艺中心",
+    "district": "浦东新区",
+    "address": "临港新片区顶科路200号",
+    "fullAddress": "上海市浦东新区临港新片区顶科路200号",
+    "aliases": [
+      "临港演艺中心",
+      "临港演艺中心",
+      "临港演艺中心"
+    ],
+    "lat": 30.879092,
+    "lng": 121.923832,
+    "amapPoiId": "310115",
+    "scheduleCount": 4,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_33",
+    "sourceId": 33,
+    "name": "MOViE MOViE影城（前滩太古里店）",
+    "district": "浦东新区",
+    "address": "东育路500弄前滩太古里石区3楼S-L3-13",
+    "fullAddress": "上海市浦东新区东育路500弄前滩太古里石区3楼S-L3-13",
+    "aliases": [
+      "MOViE MOViE影城（前滩太古里店）",
+      "MOViE MOViE影城（前滩太古里店）",
+      "MOViE MOViE影城（前滩太古里店）"
+    ],
+    "lat": 31.152428,
+    "lng": 121.481662,
+    "amapPoiId": "310115",
+    "scheduleCount": 13,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_34",
+    "sourceId": 34,
+    "name": "SFC上影影城（丁香路LUXE店）",
+    "district": "浦东新区",
+    "address": "丁香路858号3楼",
+    "fullAddress": "上海市浦东新区丁香路858号3楼",
+    "aliases": [
+      "SFC上影影城（丁香路LUXE店）",
+      "SFC上影影城（丁香路LUXE店）",
+      "SFC上影上影影城（丁香路LUXE店）"
+    ],
+    "lat": 31.225199,
+    "lng": 121.551199,
+    "amapPoiId": "310115",
+    "scheduleCount": 24,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_35",
+    "sourceId": 35,
+    "name": "SFC上影百联影城（八佰伴AMAX店）",
+    "district": "浦东新区",
+    "address": "张杨路501号10楼",
+    "fullAddress": "上海市浦东新区张杨路501号10楼",
+    "aliases": [
+      "SFC上影百联影城（八佰伴AMAX店）",
+      "SFC上影百联影城（八佰伴AMAX店）",
+      "SFC上影上影百联影城（八佰伴AMAX店）"
+    ],
+    "lat": 31.228211,
+    "lng": 121.517049,
+    "amapPoiId": "310115",
+    "scheduleCount": 23,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_36",
+    "sourceId": 36,
+    "name": "SFC永华电影荟（世纪汇店）",
+    "district": "浦东新区",
+    "address": "世纪大道1192号世纪汇广场5层022、6层001号商铺",
+    "fullAddress": "上海市浦东新区世纪大道1192号世纪汇广场5层022、6层001号商铺",
+    "aliases": [
+      "SFC永华电影荟（世纪汇店）",
+      "SFC永华电影荟（世纪汇店）",
+      "SFC上影永华电影荟（世纪汇店）"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_37",
+    "sourceId": 37,
+    "name": "上海百丽宫影城（陆家嘴中心店）",
+    "district": "浦东新区",
+    "address": "浦东南路899号陆家嘴中心商场10层L1001单元",
+    "fullAddress": "上海市浦东新区浦东南路899号陆家嘴中心商场10层L1001单元",
+    "aliases": [
+      "上海百丽宫影城（陆家嘴中心店）",
+      "百丽宫影城（陆家嘴中心店）",
+      "上海百丽宫影城（陆家嘴中心店）"
+    ],
+    "lat": 31.203259,
+    "lng": 121.60093,
+    "amapPoiId": "310115",
+    "scheduleCount": 28,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_38",
+    "sourceId": 38,
+    "name": "上海科技馆巨幕影院",
+    "district": "浦东新区",
+    "address": "世纪大道2000号B1",
+    "fullAddress": "上海市浦东新区世纪大道2000号B1",
+    "aliases": [
+      "上海科技馆巨幕影院",
+      "科技馆巨幕影院",
+      "上海科技馆巨幕影院"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_39",
+    "sourceId": 39,
+    "name": "上海百丽宫影城（万象城店）",
+    "district": "闵行区",
+    "address": "吴中路1599号L501商铺",
+    "fullAddress": "上海市闵行区吴中路1599号L501商铺",
+    "aliases": [
+      "上海百丽宫影城（万象城店）",
+      "百丽宫影城（万象城店）",
+      "上海百丽宫影城（万象城店）"
+    ],
+    "lat": 31.171004,
+    "lng": 121.370434,
+    "amapPoiId": "310112",
+    "scheduleCount": 38,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_40",
+    "sourceId": 40,
+    "name": "世纪友谊影城（LUXE南方商城店）",
+    "district": "闵行区",
+    "address": "沪闵路7250号百联南方购物中心二期9楼",
+    "fullAddress": "上海市闵行区沪闵路7250号百联南方购物中心二期9楼",
+    "aliases": [
+      "世纪友谊影城（LUXE南方商城店）",
+      "世纪友谊影城（LUXE南方商城店）",
+      "世纪友谊影城（LUXE南方商城店）"
+    ],
+    "lat": 31.131699,
+    "lng": 121.400338,
+    "amapPoiId": "310112",
+    "scheduleCount": 23,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_41",
+    "sourceId": 41,
+    "name": "星轶STARX影剧院（上海宝山日月光店）",
+    "district": "宝山区",
+    "address": "沪太路1933号宝山日月光中心2层K区202",
+    "fullAddress": "上海市宝山区沪太路1933号宝山日月光中心2层K区202",
+    "aliases": [
+      "星轶STARX影剧院（上海宝山日月光店）",
+      "星轶STARX影剧院（上海宝山日月光店）",
+      "星轶STARX影剧院（上海宝山日月光店）"
+    ],
+    "lat": 31.295325,
+    "lng": 121.418369,
+    "amapPoiId": "310113",
+    "scheduleCount": 19,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_42",
+    "sourceId": 42,
+    "name": "嘉定影剧院",
+    "district": "嘉定区",
+    "address": "城中路149号",
+    "fullAddress": "上海市嘉定区城中路149号",
+    "aliases": [
+      "嘉定影剧院",
+      "嘉定影剧院",
+      "嘉定影剧院"
+    ],
+    "lat": 31.383718,
+    "lng": 121.247727,
+    "amapPoiId": "310114",
+    "scheduleCount": 22,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_43",
+    "sourceId": 43,
+    "name": "万达影城（金山万达广场IMAX店）",
+    "district": "金山区",
+    "address": "龙皓路1188号万达广场4楼",
+    "fullAddress": "上海市金山区龙皓路1188号万达广场4楼",
+    "aliases": [
+      "万达影城（金山万达广场IMAX店）",
+      "万达影城（金山万达广场IMAX店）",
+      "万达影城（金山万达广场IMAX店）"
+    ],
+    "lat": 30.754063,
+    "lng": 121.335576,
+    "amapPoiId": "310116",
+    "scheduleCount": 4,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_44",
+    "sourceId": 44,
+    "name": "CGV影城（松江印象城杜比4DXScreen店）",
+    "district": "松江区",
+    "address": "广富林路1788弄印象城4楼",
+    "fullAddress": "上海市松江区广富林路1788弄印象城4楼",
+    "aliases": [
+      "CGV影城（松江印象城杜比4DXScreen店）",
+      "CGV影城（松江印象城杜比4DXScreen店）",
+      "CGV影城（松江印象城杜比4DXScreen店）"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_45",
+    "sourceId": 45,
+    "name": "CGV影城（青浦天空万科广场IMAX店）",
+    "district": "青浦区",
+    "address": "徐泾镇崧泽大道2229弄66号L3-01",
+    "fullAddress": "上海市青浦区徐泾镇崧泽大道2229弄66号L3-01",
+    "aliases": [
+      "CGV影城（青浦天空万科广场IMAX店）",
+      "CGV影城（青浦天空万科广场IMAX店）",
+      "CGV影城（青浦天空万科广场IMAX店）"
+    ],
+    "lat": null,
+    "lng": null,
+    "amapPoiId": null,
+    "scheduleCount": 0,
+    "isInSchedule": false
+  },
+  {
+    "cinemaCode": "cinema_46",
+    "sourceId": 46,
+    "name": "九棵树电影院",
+    "district": "奉贤区",
+    "address": "树恒路199弄1号",
+    "fullAddress": "上海市奉贤区树恒路199弄1号",
+    "aliases": [
+      "九棵树电影院",
+      "九棵树电影院",
+      "九棵树电影院"
+    ],
+    "lat": 31.227231,
+    "lng": 121.56045,
+    "amapPoiId": "310115",
+    "scheduleCount": 6,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_47",
+    "sourceId": 47,
+    "name": "万达影城（崇明万达广场IMAX店）",
+    "district": "崇明区",
+    "address": "城桥镇崇明大道8388号3F-A室",
+    "fullAddress": "上海市崇明区城桥镇崇明大道8388号3F-A室",
+    "aliases": [
+      "万达影城（崇明万达广场IMAX店）",
+      "万达影城（崇明万达广场IMAX店）",
+      "万达影城（崇明万达广场IMAX店）"
+    ],
+    "lat": 31.625786,
+    "lng": 121.417537,
+    "amapPoiId": "310151",
+    "scheduleCount": 4,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_excel_hjywv4",
+    "sourceId": null,
+    "name": "寰映影城（久光中心店）",
+    "district": "静安区",
+    "address": "共和新路2188号久光中心5楼",
+    "fullAddress": "上海市静安区共和新路2188号久光中心5楼",
+    "aliases": [
+      "寰映影城（久光中心店）"
+    ],
+    "lat": 31.275711,
+    "lng": 121.451576,
+    "amapPoiId": "310106",
+    "inferredFromExcel": true,
+    "scheduleCount": 24,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_excel_1e1l70s",
+    "sourceId": null,
+    "name": "SFC上影影城（LaLaport上海金桥店）",
+    "district": "浦东新区",
+    "address": "新金桥路738号啦啦宝都611号店铺",
+    "fullAddress": "上海市浦东新区新金桥路738号啦啦宝都611号店铺",
+    "aliases": [
+      "SFC上影影城（LaLaport上海金桥店）"
+    ],
+    "lat": 31.252555,
+    "lng": 121.603528,
+    "amapPoiId": "310115",
+    "inferredFromExcel": true,
+    "scheduleCount": 23,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_excel_6z0h2e",
+    "sourceId": null,
+    "name": "AMG海上明珠影城环球港店",
+    "district": "普陀区",
+    "address": "中山北路3300号环球港L4039",
+    "fullAddress": "上海市普陀区中山北路3300号环球港L4039",
+    "aliases": [
+      "AMG海上明珠影城环球港店"
+    ],
+    "lat": 31.233328,
+    "lng": 121.412589,
+    "amapPoiId": "310107",
+    "inferredFromExcel": true,
+    "scheduleCount": 24,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_excel_1qsmddn",
+    "sourceId": null,
+    "name": "上海米格影城",
+    "district": "青浦区",
+    "address": "赵巷镇嘉松中路5999弄51号E区3楼电影院",
+    "fullAddress": "上海市青浦区赵巷镇嘉松中路5999弄51号E区3楼电影院",
+    "aliases": [
+      "上海米格影城"
+    ],
+    "lat": 31.151196,
+    "lng": 121.229448,
+    "amapPoiId": "310118",
+    "inferredFromExcel": true,
+    "scheduleCount": 4,
+    "isInSchedule": true
+  },
+  {
+    "cinemaCode": "cinema_excel_1fasum0",
+    "sourceId": null,
+    "name": "CGV影城（松江印象城杜比ULTRA 4DX店）",
+    "district": "松江区",
+    "address": "广富林路1788弄印象城4层",
+    "fullAddress": "上海市松江区广富林路1788弄印象城4层",
+    "aliases": [
+      "CGV影城（松江印象城杜比ULTRA 4DX店）"
+    ],
+    "lat": 31.061107,
+    "lng": 121.222662,
+    "amapPoiId": "310117",
+    "inferredFromExcel": true,
+    "scheduleCount": 4,
+    "isInSchedule": true
+  }
+]

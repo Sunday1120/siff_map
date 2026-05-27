@@ -1,0 +1,87 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "code": "CINEMA_INFERRED_FROM_EXCEL",
+      "rowNumber": 35,
+      "cinemaName": "寰映影城（久光中心店）",
+      "cinemaAddress": "静安区共和新路2188号久光中心5楼",
+      "message": "第 35 行影院不在影院地址.jsonl 中，已按 Excel 地址临时加入。"
+    },
+    {
+      "code": "CINEMA_INFERRED_FROM_EXCEL",
+      "rowNumber": 59,
+      "cinemaName": "SFC上影影城（LaLaport上海金桥店）",
+      "cinemaAddress": "浦东新区新金桥路738号啦啦宝都611号店铺",
+      "message": "第 59 行影院不在影院地址.jsonl 中，已按 Excel 地址临时加入。"
+    },
+    {
+      "code": "CINEMA_INFERRED_FROM_EXCEL",
+      "rowNumber": 115,
+      "cinemaName": "AMG海上明珠影城环球港店",
+      "cinemaAddress": "普陀区中山北路3300号环球港L4039",
+      "message": "第 115 行影院不在影院地址.jsonl 中，已按 Excel 地址临时加入。"
+    },
+    {
+      "code": "CINEMA_INFERRED_FROM_EXCEL",
+      "rowNumber": 230,
+      "cinemaName": "上海米格影城",
+      "cinemaAddress": "青浦区赵巷镇嘉松中路5999弄51号E区3楼电影院",
+      "message": "第 230 行影院不在影院地址.jsonl 中，已按 Excel 地址临时加入。"
+    },
+    {
+      "code": "CINEMA_INFERRED_FROM_EXCEL",
+      "rowNumber": 236,
+      "cinemaName": "CGV影城（松江印象城杜比ULTRA 4DX店）",
+      "cinemaAddress": "松江区广富林路1788弄印象城4层",
+      "message": "第 236 行影院不在影院地址.jsonl 中，已按 Excel 地址临时加入。"
+    },
+    {
+      "code": "DURATION_ASSUMED",
+      "rowNumber": 1439,
+      "value": "null分钟",
+      "assumedDurationMin": 120,
+      "message": "第 1439 行片长缺失，临时按 120 分钟计算结束时间。"
+    },
+    {
+      "code": "DURATION_ASSUMED",
+      "rowNumber": 1440,
+      "value": "null分钟",
+      "assumedDurationMin": 120,
+      "message": "第 1440 行片长缺失，临时按 120 分钟计算结束时间。"
+    },
+    {
+      "code": "DURATION_ASSUMED",
+      "rowNumber": 1441,
+      "value": "null分钟",
+      "assumedDurationMin": 120,
+      "message": "第 1441 行片长缺失，临时按 120 分钟计算结束时间。"
+    },
+    {
+      "code": "DURATION_ASSUMED",
+      "rowNumber": 1442,
+      "value": "null分钟",
+      "assumedDurationMin": 120,
+      "message": "第 1442 行片长缺失，临时按 120 分钟计算结束时间。"
+    },
+    {
+      "code": "DURATION_ASSUMED",
+      "rowNumber": 1443,
+      "value": "null分钟",
+      "assumedDurationMin": 120,
+      "message": "第 1443 行片长缺失，临时按 120 分钟计算结束时间。"
+    }
+  ],
+  "meta": {
+    "datasetName": "第27届上海国际电影节排片表",
+    "festivalYear": 2026,
+    "sourceFile": "第27届上海国际电影节排片表.xlsx",
+    "generatedAt": "2026-05-26T11:32:03.986Z",
+    "rowCount": 1443,
+    "filmCount": 353,
+    "cinemaCount": 43,
+    "scheduleCount": 1443,
+    "errorCount": 0,
+    "warningCount": 10
+  }
+}

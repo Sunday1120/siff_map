@@ -1,0 +1,12 @@
+{
+  "datasetName": "第27届上海国际电影节排片表",
+  "festivalYear": 2026,
+  "sourceFile": "第27届上海国际电影节排片表.xlsx",
+  "generatedAt": "2026-05-26T11:32:03.986Z",
+  "rowCount": 1443,
+  "filmCount": 353,
+  "cinemaCount": 43,
+  "scheduleCount": 1443,
+  "errorCount": 0,
+  "warningCount": 10
+}
