@@ -1,101 +1,59 @@
 # 上影节观影地图
 
-这是一个面向 GitHub Pages 静态发布的上影节观影辅助工具。前端读取构建期生成的静态 JSON，支持影院地图、排片筛选、想看清单、通勤风险提示、日历导出，以及小红书/公众号图片入口。
+一个为第 27 届上海国际电影节观众准备的非官方观影规划工具。项目把排片 Excel 整理成可筛选、可收藏、可导出日历的静态网页，并结合影院地图与预计算通勤时间，帮助观众更快判断“想看哪场”和“来不来得及赶下一场”。
 
-## 目录
+[在线访问](https://sunday1120.github.io/siff_map/)
 
-- 前端项目：`preview/`
-- 排片 Excel：`第27届上海国际电影节排片表.xlsx`
-- 基础影院列表：`影院地址.jsonl`
-- 高德 Web 服务 Key：`高德api.txt`（只供本地脚本读取，不会打包到前端）
-- 联系方式图片：`小红书.jpg`、`公众号.png`
+![桌面端地图与排片](preview/screenshot-desktop.png)
 
-## 本地运行
+## GitHub 项目说明建议
 
-请在 D 盘项目目录内安装和运行依赖，不要把依赖装到 C 盘。
+第 27 届上海国际电影节非官方观影地图与排片规划工具，支持影院地图、排片筛选、想看清单、赶场风险提示和日历导出。
 
-```powershell
-cd D:\coding\siff_map\preview
-npm install
-npm run import:excel
-npm run precompute:commute
-npm run validate:data
-npm run dev
-```
+## 主要功能
 
-浏览器打开 Vite 输出的本地地址，通常是 `http://127.0.0.1:5173/`。
+- 影院地图：支持真实地图底图与本地上海影院分布图两种展示形态。
+- 排片检索：按影片、导演、影院、制片国家/地区搜索，并支持日期、区域、影院、时段等筛选。
+- 想看清单：使用浏览器本地存储保存候选场次，不需要登录账号。
+- 赶场提醒：基于预计算通勤矩阵识别时间重叠、同影院换场间隔不足、跨影院通勤不足和通勤数据缺失。
+- 行程导出：想看清单可导出 `.ics` 日历文件，也可复制为纯文本行程。
+- 静态部署：前端只读取构建产物中的 JSON 文件，适合直接发布到 GitHub Pages。
 
-## 数据更新流程
+## 截图
 
-```powershell
-cd D:\coding\siff_map\preview
-npm run import:excel
-npm run precompute:commute
-npm run validate:data
-npm run build
-```
+| 地图与排片 | 想看清单 |
+| --- | --- |
+| ![桌面端地图](preview/screenshot-desktop.png) | ![桌面端想看清单](preview/screenshot-watchlist.png) |
 
-`import:excel` 会生成：
+| 移动端地图 | 移动端片单 | 移动端想看 |
+| --- | --- | --- |
+| ![移动端地图](preview/screenshot-mobile-map.png) | ![移动端片单](preview/screenshot-mobile-list.png) | ![移动端想看清单](preview/screenshot-mobile-watchlist.png) |
 
-- `preview/public/data/cinemas.json`
-- `preview/public/data/films.json`
-- `preview/public/data/schedules.json`
-- `preview/public/data/commute-matrix.json`
-- `preview/public/data/dataset-meta.json`
-- `preview/public/data/import-report.json`
+## 数据概况
 
-当前 Excel 导入结果为 1443 场排片、353 部影片、43 家有排片影院。`import-report.json` 中保留了 5 家从 Excel 地址推断的新影院和 5 条获奖影片占位场次的估算片长 warning。
+- 数据源：`第27届上海国际电影节排片表.xlsx`
+- 当前导入结果：1443 场排片、353 部影片、43 家有排片影院
+- 数据生成时间：2026-05-26 19:32:03（上海时间）
+- 导入报告：`preview/public/data/import-report.json`
+- 静态数据目录：`preview/public/data/`
 
-## 高德 API 使用
+导入脚本会把 Excel、影院地址表和通勤矩阵整理为前端可直接读取的 JSON。当前报告中包含 5 家从 Excel 地址推断加入的新影院，以及 5 条片长缺失场次的临时估算提醒。
 
-默认 `npm run precompute:commute` 使用 mock，不消耗高德额度。真实请求只在本地或 CI 后台脚本中执行，前端不会直连 `restapi.amap.com`。
+本工具为个人整理的非官方辅助项目，排片、购票、活动与影院信息请以上海国际电影节官方发布为准。
 
-地图页支持调用高德地图 JSAPI 2.0 展示真实地图底图和影院点位。该能力只用于地图展示，不用于地理编码或路线规划。未配置前端 JSAPI Key 时，页面会自动降级为本地 SVG 地图底图。
+## 技术栈
 
-本地启用高德地图展示时，在 `preview/.env.local` 写入：
+- React 19、Vite 7、Tailwind CSS
+- lucide-react 图标
+- JSZip 与 fast-xml-parser 解析排片 Excel
+- 高德地图 JSAPI 2.0 用于地图展示；通勤信息以静态缓存形式呈现
 
-```powershell
-VITE_AMAP_JS_KEY=你的高德 Web 端 JSAPI Key
-VITE_AMAP_SECURITY_CODE=你的高德 JSAPI 安全密钥
-```
+## 数据与发布
 
-`VITE_AMAP_JS_KEY` 和 `VITE_AMAP_SECURITY_CODE` 会进入浏览器前端产物，请使用高德平台中面向 Web 端 JSAPI 的 Key，并配置域名白名单或对应安全方案。`高德api.txt` 中的 Web 服务 Key 仍只供本地脚本读取，不写入前端。
+项目以静态网页形式发布到 GitHub Pages。页面运行时读取已经生成好的排片、影院、影片、通勤缓存和导入报告数据，不依赖后端服务。
 
-刷新真实影院坐标：
+地图展示支持真实地图底图和本地静态底图两种形态；通勤提醒来自发布前生成的缓存数据，页面不会在浏览器中实时请求路线规划服务。
 
-```powershell
-npm run precompute:commute -- --real --geocode-only --refresh-geocode --throttle-ms 700
-```
+## 免责声明
 
-真实驾车通勤建议在工作日 10:00-16:00 之间执行，以便更接近工作时间道路情况：
-
-```powershell
-npm run precompute:commute -- --real --modes DRIVING --replace-mock --throttle-ms 1200
-```
-
-公共交通和骑行全量真实矩阵请求量较大，脚本默认会拦截大批量真实请求。建议分批执行，每批只替换一部分 mock 数据，并通过 `--throttle-ms` 控制请求间隔：
-
-```powershell
-npm run precompute:commute -- --real --modes TRANSIT_SUBWAY --replace-mock --max-pairs 300 --throttle-ms 1200
-npm run precompute:commute -- --real --modes BICYCLING --replace-mock --max-pairs 300 --throttle-ms 1200
-```
-
-`--replace-mock` 只会请求仍为 mock 的影院组合，已有真实高德结果不会重复消耗额度。脚本会在每次请求或批量请求后写入 `commute-matrix.json`，即使遇到限额或网络错误，也能保留已经完成的部分。明确确认大批量时才使用 `--allow-large-run`。
-
-如果本机通过代理访问外网，请保留 `HTTP_PROXY` / `HTTPS_PROXY` 环境变量。通勤脚本会显式使用这些代理变量访问高德 Web 服务，避免 Node 默认 `fetch` 不走系统代理导致连接到 TUN 地址超时。
-
-## 测试
-
-```powershell
-cd D:\coding\siff_map\preview
-npm test
-npm run validate:data
-npm run build
-python C:\Users\zhout\.codex\skills\webapp-testing\scripts\with_server.py --server "npm run dev -- --port 5173" --port 5173 --timeout 60 -- cmd /c npm run e2e
-```
-
-端到端测试会覆盖地图、片单搜索、加入想看、想看页、联系方式弹窗和移动端片单页，并更新 `preview/screenshot-desktop.png` 与 `preview/screenshot-mobile.png`。
-
-## 发布
-
-仓库包含 `.github/workflows/pages.yml`。推送到 `main` 后，GitHub Actions 会安装依赖、导入 Excel、生成 mock 通勤矩阵、校验数据、构建 Vite 静态产物，并发布 `preview/dist`。
+本项目不是上海国际电影节官方项目，也不提供购票服务。页面中的排片、影院、路线和通勤信息仅供个人规划参考；正式观影安排请以官方排片、购票平台和影院现场信息为准。
