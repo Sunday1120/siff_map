@@ -29,11 +29,12 @@ import { createAmapMarkerContent, getAmapRuntimeConfig, loadAmap } from "./lib/a
 import {
   COMMUTE_MODES,
   DEFAULT_COMMUTE_MODE,
+  buildVisibleCinemas,
   detectWatchlistIssues,
   findCommute,
   formatClock,
   formatFestivalDate,
-  groupBy,
+  formatShanghaiDate,
   issuesByScheduleUid,
   minutesBetween,
 } from "./lib/core.js";
@@ -461,7 +462,7 @@ function MapPage({ cinemas, schedules, filters, setFilters, dateOptions, distric
           )}
           <div className="absolute left-5 top-5 z-30 max-w-[calc(100%-2.5rem)] rounded-lg border border-[#e7d7b8] bg-white/95 p-3 shadow-[6px_6px_0_rgba(13,39,38,0.35)] sm:max-w-xs">
             <p className="text-xs font-medium text-[#9a3128]">{mapProviderLabel}</p>
-            <h2 className="mt-1 text-lg font-semibold text-[#241914]">点选影院，查看排片</h2>
+            <h2 className="mt-1 text-lg font-semibold text-[#241914]">点选影院，查看信息</h2>
             <p className="mt-1 text-sm leading-6 text-[#6d5c48]">{showAmap ? "地图用于定位影院；通勤时间来自预计算缓存，受路况、散场与排队影响，仅供规划参考。" : "本地底图用于定位影院；通勤时间来自预计算缓存，仅供规划参考。"}</p>
           </div>
           <div className="absolute bottom-4 right-4 z-30 flex max-w-[calc(100%-2rem)] items-center overflow-hidden rounded-lg border border-[#d8c8aa] bg-white/95 shadow-[0_12px_26px_rgba(36,25,20,0.18)]">
@@ -479,7 +480,7 @@ function MapPage({ cinemas, schedules, filters, setFilters, dateOptions, distric
         </div>
       </section>
       <aside className="space-y-4 lg:min-h-0">
-        <section ref={selectedCinemaPanelRef} aria-label="当前影院片单" className="scroll-mt-24 rounded-lg border border-[#d8c8aa] bg-white p-5 shadow-[0_10px_24px_rgba(50,38,26,0.06)] lg:flex lg:h-full lg:min-h-0 lg:flex-col lg:overflow-hidden">
+        <section ref={selectedCinemaPanelRef} aria-label="当前影院信息与片单" className="scroll-mt-24 rounded-lg border border-[#d8c8aa] bg-white p-5 shadow-[0_10px_24px_rgba(50,38,26,0.06)] lg:flex lg:h-full lg:min-h-0 lg:flex-col lg:overflow-hidden">
           <div className="flex shrink-0 items-start justify-between gap-4">
             <div>
               <p className="text-xs font-medium text-[#9a3128]">当前影院</p>
@@ -502,7 +503,7 @@ function MapPage({ cinemas, schedules, filters, setFilters, dateOptions, distric
                 </div>
               </article>
             ))}
-            {!selectedSchedules.length && <p className="rounded-lg border border-dashed border-[#d8c8aa] p-4 text-sm text-[#6d5c48]">当前筛选条件下该影院暂无排片。</p>}
+            {!selectedSchedules.length && <p className="rounded-lg border border-dashed border-[#d8c8aa] p-4 text-sm text-[#6d5c48]">当前没有可展示的排片数据；影院地图信息仍可查看。</p>}
           </div>
         </section>
       </aside>
@@ -515,7 +516,7 @@ function ListPage({ schedules, filters, setFilters, dateOptions, districtOptions
     <div className="mx-auto max-w-6xl space-y-4 px-4 py-4 sm:px-6 lg:px-8">
       <div className="rounded-lg border border-[#d8c8aa] bg-white p-5 shadow-[0_10px_24px_rgba(50,38,26,0.06)]">
         <h2 className="text-xl font-semibold text-[#241914]">完整片单</h2>
-        <p className="mt-1 text-sm text-[#6d5c48]">标签来自 Excel 字段：单元、制片国/地区、时长、影厅和见面会。</p>
+        <p className="mt-1 text-sm text-[#6d5c48]">排片数据可用时可按影片、影院、日期、区域和时段筛选；当前没有排片时会显示空状态。</p>
       </div>
       <Filters filters={filters} setFilters={setFilters} dateOptions={dateOptions} districtOptions={districtOptions} cinemaOptions={cinemaOptions} />
       <div className="flex items-center justify-between px-1 text-sm text-[#6d5c48]">
@@ -541,7 +542,7 @@ function ListPage({ schedules, filters, setFilters, dateOptions, districtOptions
           </article>
         ))}
       </div>
-      {!schedules.length && <p className="rounded-lg border border-dashed border-[#d8c8aa] bg-white p-8 text-center text-sm text-[#6d5c48]">当前筛选条件下暂无排片。</p>}
+      {!schedules.length && <p className="rounded-lg border border-dashed border-[#d8c8aa] bg-white p-8 text-center text-sm text-[#6d5c48]">当前没有可展示的排片数据。</p>}
     </div>
   );
 }
@@ -633,7 +634,7 @@ function WatchlistPage({ watchlist, schedulesByUid, allSchedules, commuteMatrix,
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
               <h2 className="text-xl font-semibold text-[#241914]">我的想看</h2>
-              <p className="mt-1 text-sm text-[#6d5c48]">本地保存，不需要登录。切换通勤方式后会按缓存数据重新估算赶场风险，结果仅供规划参考。</p>
+              <p className="mt-1 text-sm text-[#6d5c48]">仅保存在当前浏览器本地，不需要登录，也不会同步到其他设备。切换通勤方式后会按缓存数据重新估算赶场风险，结果仅供规划参考。</p>
             </div>
             <ModeToggle mode={watchlist.preferredCommuteMode} setMode={watchlist.setPreferredCommuteMode} />
           </div>
@@ -720,7 +721,7 @@ function Footer({ meta }) {
     <footer className="border-t border-[#d8c8aa] bg-[#123c3a] pb-24 text-white md:pb-0">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 text-sm sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
         <div>
-          <p className="font-medium text-[#f2cf65]">{siteConfig.name}｜数据更新时间：{meta?.generatedAt?.slice(0, 10) || siteConfig.updatedFallback}</p>
+          <p className="font-medium text-[#f2cf65]">{siteConfig.name}｜数据更新时间：{meta?.generatedAt ? formatShanghaiDate(meta.generatedAt) : siteConfig.updatedFallback}</p>
           <p className="mt-1 max-w-3xl text-[#c8ddd8]">{siteConfig.disclaimer}</p>
         </div>
         <div className="flex flex-wrap gap-3">
@@ -767,8 +768,7 @@ export default function App() {
   }, [data]);
   const filteredSchedules = useMemo(() => (data?.schedules || []).filter((schedule) => scheduleMatches(schedule, filters, watchlist.uidSet)), [data, filters, watchlist.uidSet]);
   const visibleCinemas = useMemo(() => {
-    const counts = groupBy(filteredSchedules, (schedule) => schedule.cinemaCode);
-    return (data?.cinemas || []).map((cinema) => ({ ...cinema, scheduleCount: counts[cinema.cinemaCode]?.length || 0 })).filter((cinema) => cinema.scheduleCount > 0);
+    return buildVisibleCinemas(data?.cinemas || [], filteredSchedules);
   }, [data, filteredSchedules]);
 
   useEffect(() => {
@@ -776,15 +776,15 @@ export default function App() {
   }, [selectedCinemaCode, visibleCinemas]);
 
   if (dataset.status === "loading") {
-    return <main className="flex min-h-screen items-center justify-center bg-[#edf1ed] text-[#123c3a]">正在加载上影节排片数据...</main>;
+    return <main className="flex min-h-screen items-center justify-center bg-[#edf1ed] text-[#123c3a]">正在加载上影节地图数据...</main>;
   }
 
   if (dataset.status === "error") {
     return (
       <main className="flex min-h-screen items-center justify-center bg-[#edf1ed] p-4 text-[#241914]">
         <section className="max-w-lg rounded-lg border border-[#d8c8aa] bg-white p-6 shadow-xl">
-          <h1 className="text-xl font-semibold">静态数据尚未生成</h1>
-          <p className="mt-3 text-sm leading-6 text-[#6d5c48]">请先在 preview 目录运行 `npm run import:excel`，再运行 `npm run precompute:commute` 和 `npm run dev`。</p>
+          <h1 className="text-xl font-semibold">数据暂时无法加载</h1>
+          <p className="mt-3 text-sm leading-6 text-[#6d5c48]">当前页面没有读取到完整的静态数据，请稍后刷新页面或返回项目主页查看说明。</p>
           <p className="mt-2 text-xs text-[#9a3128]">{dataset.error?.message}</p>
         </section>
       </main>

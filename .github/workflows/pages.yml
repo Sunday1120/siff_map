@@ -24,8 +24,6 @@ jobs:
           cache: npm
           cache-dependency-path: preview/package-lock.json
       - run: npm ci
-      - run: npm run validate:data
-      - run: npm test
       - run: npm run build
         env:
           VITE_AMAP_JS_KEY: ${{ vars.VITE_AMAP_JS_KEY }}

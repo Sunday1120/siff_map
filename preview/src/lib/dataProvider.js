@@ -6,13 +6,12 @@ async function fetchJson(path) {
 }
 
 export async function loadStaticDataset() {
-  const [cinemas, films, schedules, commuteMatrix, meta, report] = await Promise.all([
+  const [cinemas, films, schedules, commuteMatrix, meta] = await Promise.all([
     fetchJson("data/cinemas.json"),
     fetchJson("data/films.json"),
     fetchJson("data/schedules.json"),
     fetchJson("data/commute-matrix.json"),
     fetchJson("data/dataset-meta.json"),
-    fetchJson("data/import-report.json").catch(() => ({ errors: [], warnings: [] })),
   ]);
-  return { cinemas, films, schedules, commuteMatrix, meta, report };
+  return { cinemas, films, schedules, commuteMatrix, meta };
 }

@@ -14,8 +14,8 @@
     "lat": 31.232991,
     "lng": 121.471272,
     "amapPoiId": "310101",
-    "scheduleCount": 102,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_2",
@@ -32,8 +32,8 @@
     "lat": 31.232706,
     "lng": 121.476082,
     "amapPoiId": "310101",
-    "scheduleCount": 68,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_3",
@@ -50,8 +50,8 @@
     "lat": 31.220895,
     "lng": 121.460422,
     "amapPoiId": "310101",
-    "scheduleCount": 40,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_4",
@@ -68,8 +68,8 @@
     "lat": 31.238417,
     "lng": 121.475593,
     "amapPoiId": "310101",
-    "scheduleCount": 28,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_5",
@@ -86,8 +86,8 @@
     "lat": 31.218174,
     "lng": 121.474826,
     "amapPoiId": "310101",
-    "scheduleCount": 40,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_6",
@@ -104,8 +104,8 @@
     "lat": 31.21818,
     "lng": 121.466759,
     "amapPoiId": "310101",
-    "scheduleCount": 23,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_7",
@@ -122,8 +122,8 @@
     "lat": 31.217954,
     "lng": 121.461389,
     "amapPoiId": "310101",
-    "scheduleCount": 27,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_8",
@@ -176,8 +176,8 @@
     "lat": 31.235073,
     "lng": 121.452228,
     "amapPoiId": "310106",
-    "scheduleCount": 39,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_11",
@@ -194,8 +194,8 @@
     "lat": 31.22681,
     "lng": 121.451874,
     "amapPoiId": "310106",
-    "scheduleCount": 41,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_12",
@@ -212,8 +212,8 @@
     "lat": 31.268295,
     "lng": 121.458646,
     "amapPoiId": "310106",
-    "scheduleCount": 42,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_13",
@@ -230,8 +230,8 @@
     "lat": 31.279698,
     "lng": 121.426285,
     "amapPoiId": "310106",
-    "scheduleCount": 12,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_14",
@@ -248,8 +248,8 @@
     "lat": 31.237571,
     "lng": 121.448666,
     "amapPoiId": "310106",
-    "scheduleCount": 35,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_15",
@@ -284,8 +284,8 @@
     "lat": 31.223978,
     "lng": 121.449833,
     "amapPoiId": "310106",
-    "scheduleCount": 31,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_17",
@@ -302,8 +302,8 @@
     "lat": 31.185071,
     "lng": 121.451169,
     "amapPoiId": "310104",
-    "scheduleCount": 40,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_18",
@@ -320,8 +320,8 @@
     "lat": 31.194985,
     "lng": 121.436656,
     "amapPoiId": "310104",
-    "scheduleCount": 40,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_19",
@@ -338,8 +338,8 @@
     "lat": 31.174642,
     "lng": 121.447236,
     "amapPoiId": "310104",
-    "scheduleCount": 46,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_20",
@@ -356,8 +356,8 @@
     "lat": 31.215569,
     "lng": 121.458139,
     "amapPoiId": "310104",
-    "scheduleCount": 32,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_21",
@@ -374,8 +374,8 @@
     "lat": 31.193311,
     "lng": 121.439673,
     "amapPoiId": "310104",
-    "scheduleCount": 33,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_22",
@@ -392,8 +392,8 @@
     "lat": 31.160088,
     "lng": 121.462672,
     "amapPoiId": "310104",
-    "scheduleCount": 48,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_23",
@@ -410,8 +410,8 @@
     "lat": 31.202305,
     "lng": 121.429665,
     "amapPoiId": "310105",
-    "scheduleCount": 149,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_24",
@@ -428,8 +428,8 @@
     "lat": 31.211743,
     "lng": 121.403976,
     "amapPoiId": "310105",
-    "scheduleCount": 81,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_25",
@@ -446,8 +446,8 @@
     "lat": 31.216358,
     "lng": 121.414394,
     "amapPoiId": "310105",
-    "scheduleCount": 55,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_26",
@@ -464,8 +464,8 @@
     "lat": 31.229229,
     "lng": 121.403627,
     "amapPoiId": "310107",
-    "scheduleCount": 46,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_27",
@@ -482,8 +482,8 @@
     "lat": 31.303979,
     "lng": 121.506943,
     "amapPoiId": "310110",
-    "scheduleCount": 8,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_28",
@@ -500,8 +500,8 @@
     "lat": 31.311881,
     "lng": 121.512629,
     "amapPoiId": "310110",
-    "scheduleCount": 25,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_29",
@@ -536,8 +536,8 @@
     "lat": 31.248543,
     "lng": 121.498514,
     "amapPoiId": "310109",
-    "scheduleCount": 25,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_31",
@@ -572,8 +572,8 @@
     "lat": 30.879092,
     "lng": 121.923832,
     "amapPoiId": "310115",
-    "scheduleCount": 4,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_33",
@@ -590,8 +590,8 @@
     "lat": 31.152428,
     "lng": 121.481662,
     "amapPoiId": "310115",
-    "scheduleCount": 13,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_34",
@@ -608,8 +608,8 @@
     "lat": 31.225199,
     "lng": 121.551199,
     "amapPoiId": "310115",
-    "scheduleCount": 24,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_35",
@@ -626,8 +626,8 @@
     "lat": 31.228211,
     "lng": 121.517049,
     "amapPoiId": "310115",
-    "scheduleCount": 23,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_36",
@@ -662,8 +662,8 @@
     "lat": 31.203259,
     "lng": 121.60093,
     "amapPoiId": "310115",
-    "scheduleCount": 28,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_38",
@@ -698,8 +698,8 @@
     "lat": 31.171004,
     "lng": 121.370434,
     "amapPoiId": "310112",
-    "scheduleCount": 38,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_40",
@@ -716,8 +716,8 @@
     "lat": 31.131699,
     "lng": 121.400338,
     "amapPoiId": "310112",
-    "scheduleCount": 23,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_41",
@@ -734,8 +734,8 @@
     "lat": 31.295325,
     "lng": 121.418369,
     "amapPoiId": "310113",
-    "scheduleCount": 19,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_42",
@@ -752,8 +752,8 @@
     "lat": 31.383718,
     "lng": 121.247727,
     "amapPoiId": "310114",
-    "scheduleCount": 22,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_43",
@@ -770,8 +770,8 @@
     "lat": 30.754063,
     "lng": 121.335576,
     "amapPoiId": "310116",
-    "scheduleCount": 4,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_44",
@@ -824,8 +824,8 @@
     "lat": 31.227231,
     "lng": 121.56045,
     "amapPoiId": "310115",
-    "scheduleCount": 6,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
     "cinemaCode": "cinema_47",
@@ -842,11 +842,11 @@
     "lat": 31.625786,
     "lng": 121.417537,
     "amapPoiId": "310151",
-    "scheduleCount": 4,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
-    "cinemaCode": "cinema_excel_hjywv4",
+    "cinemaCode": "cinema_48",
     "sourceId": null,
     "name": "寰映影城（久光中心店）",
     "district": "静安区",
@@ -858,12 +858,11 @@
     "lat": 31.275711,
     "lng": 121.451576,
     "amapPoiId": "310106",
-    "inferredFromExcel": true,
-    "scheduleCount": 24,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
-    "cinemaCode": "cinema_excel_1e1l70s",
+    "cinemaCode": "cinema_49",
     "sourceId": null,
     "name": "SFC上影影城（LaLaport上海金桥店）",
     "district": "浦东新区",
@@ -875,12 +874,11 @@
     "lat": 31.252555,
     "lng": 121.603528,
     "amapPoiId": "310115",
-    "inferredFromExcel": true,
-    "scheduleCount": 23,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
-    "cinemaCode": "cinema_excel_6z0h2e",
+    "cinemaCode": "cinema_50",
     "sourceId": null,
     "name": "AMG海上明珠影城环球港店",
     "district": "普陀区",
@@ -892,12 +890,11 @@
     "lat": 31.233328,
     "lng": 121.412589,
     "amapPoiId": "310107",
-    "inferredFromExcel": true,
-    "scheduleCount": 24,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
-    "cinemaCode": "cinema_excel_1qsmddn",
+    "cinemaCode": "cinema_51",
     "sourceId": null,
     "name": "上海米格影城",
     "district": "青浦区",
@@ -909,12 +906,11 @@
     "lat": 31.151196,
     "lng": 121.229448,
     "amapPoiId": "310118",
-    "inferredFromExcel": true,
-    "scheduleCount": 4,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   },
   {
-    "cinemaCode": "cinema_excel_1fasum0",
+    "cinemaCode": "cinema_52",
     "sourceId": null,
     "name": "CGV影城（松江印象城杜比ULTRA 4DX店）",
     "district": "松江区",
@@ -926,8 +922,7 @@
     "lat": 31.061107,
     "lng": 121.222662,
     "amapPoiId": "310117",
-    "inferredFromExcel": true,
-    "scheduleCount": 4,
-    "isInSchedule": true
+    "scheduleCount": 0,
+    "isInSchedule": false
   }
 ]

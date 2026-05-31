@@ -8,6 +8,7 @@ node_modules/
 preview/node_modules/
 dist/
 preview/dist/
+*.log
 run-logs/
 preview/run-logs/
 高德api.txt
