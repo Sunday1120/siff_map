@@ -3,18 +3,26 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "vitest run",
+    "import:excel": "node scripts/import-excel.mjs",
+    "precompute:commute": "node scripts/precompute-commute.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
     "build": "vite build"
   },
   "dependencies": {
+    "fast-xml-parser": "^5.8.0",
+    "jszip": "^3.10.1",
     "lucide-react": "^0.468.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "undici": "^8.3.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5.1.0",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
+    "vitest": "^4.1.7",
     "vite": "^7.2.4"
   }
 }
