@@ -74,4 +74,16 @@ describe("影院与 Excel 导入", () => {
     expect(dataset.warnings).toEqual(expect.arrayContaining([expect.objectContaining({ code: "DURATION_ASSUMED" })]));
     expect(dataset.schedules[0].durationMin).toBe(120);
   });
+
+  it("从 Excel 标题读取当前届数作为数据集名称", () => {
+    const rows = [
+      ["第28届上海国际电影节排片表"],
+      ["单元", "中文片名", "英文片名", "导演", "制片国/地区", "时长", "日期", "放映时间", "影院", "影厅", "影院地址", "见面会"],
+      ["世界万象", "新片", "NEW FILM", "导演", "中国", "100分钟", "6月14日", "12:30", "曹杨影城", "1号厅", "普陀区兰溪路125号2楼", ""],
+    ];
+
+    const dataset = buildStaticDataset({ rows, cinemas: readCinemaJsonl(cinemaJsonl), festivalYear: 2026 });
+
+    expect(dataset.meta.datasetName).toBe("第28届上海国际电影节排片表");
+  });
 });

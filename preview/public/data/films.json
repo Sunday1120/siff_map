@@ -1,1 +1,2938 @@
-[]
+[
+  {
+    "filmUid": "film_1qlyzsb",
+    "titleCn": "137号案件",
+    "titleOriginal": "CASE 137",
+    "director": "多米尼克·摩尔",
+    "countryOrRegion": "法国",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_1xcs5xb",
+    "titleCn": "2026 金爵奖动画短片合集",
+    "titleOriginal": "THE 2026 GOLDEN GOBLET AWARDS SHORT FILM COLLECTION - ANIMATED SHORT FILM COLLECTION",
+    "director": "阿达·古维尼尔, 何佳轩, 萨尔瓦托雷·千杜卡提, 科曼丹特·贝贝, 瓦莱里娅·科扎里尼",
+    "countryOrRegion": "比利时,中国,意大利,西班牙,斯洛文尼亚",
+    "durationMin": 62
+  },
+  {
+    "filmUid": "film_15af8uv",
+    "titleCn": "2026金爵奖真人短片合集 1",
+    "titleOriginal": "THE 2026 GLODEN GOBLET AWARDS SHORT FILM COMPETITION - Live-Action SHORT FILM COLLECTION 1",
+    "director": "扬·米卡, 克莱尔·迪特里希, 克里斯蒂安·波帕, 许伟豪, 袁舒琪",
+    "countryOrRegion": "捷克,法国,罗马尼亚,中国",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_1a7ihtk",
+    "titleCn": "2026金爵奖真人短片合集 2",
+    "titleOriginal": "THE 2026 GLODEN GOBLET AWARDS SHORT FILM COMPETITION - Live-Action SHORT FILM COLLECTION 2",
+    "director": "韩睿芷, 雷娜塔·卢奇奇, 林庭萱, 陈可迪, 索菲亚·库斯滕马赫",
+    "countryOrRegion": "加拿大,克罗地亚,中国,泰国,德国",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_1a8hzpx",
+    "titleCn": "405谋杀案",
+    "titleOriginal": "MURDER IN 405",
+    "director": "沈耀庭",
+    "countryOrRegion": "中国",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_8aj3i7",
+    "titleCn": "500英里 (4K)",
+    "titleOriginal": "500 MILES (4K)",
+    "director": "摩根·马修斯",
+    "countryOrRegion": "英国,爱尔兰,塞浦路斯",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_3qddu",
+    "titleCn": "阿马德欧与假设的新世界",
+    "titleOriginal": "AMADEO AND THE HYPOTHETICAL NEW WORLD",
+    "director": "布伦达·利吉亚, 埃杜·费利斯托克",
+    "countryOrRegion": "巴西",
+    "durationMin": 105
+  },
+  {
+    "filmUid": "film_1k6yo9m",
+    "titleCn": "阿萨德 (4K)",
+    "titleOriginal": "ASAD (4K)",
+    "director": "穆罕默德·迪亚卜",
+    "countryOrRegion": "埃及",
+    "durationMin": 136
+  },
+  {
+    "filmUid": "film_1ijgyz9",
+    "titleCn": "阿诗玛 （4K）",
+    "titleOriginal": "ASHIMA (4K)",
+    "director": "刘琼",
+    "countryOrRegion": "中国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_1jefcvh",
+    "titleCn": "哀乐中年 (4K)",
+    "titleOriginal": "SORROWS AND JOYS OF A MIDDLE-AGED MAN (4K)",
+    "director": "桑弧",
+    "countryOrRegion": "中国",
+    "durationMin": 110
+  },
+  {
+    "filmUid": "film_1h5ujt7",
+    "titleCn": "埃里克·侯麦：少年心气",
+    "titleOriginal": "ERIC ROHMER, THE SPIRIT OF CHILDHOOD",
+    "director": "帕斯卡莱·布厄尼克, 诺埃尔·埃尔普",
+    "countryOrRegion": "法国",
+    "durationMin": 60
+  },
+  {
+    "filmUid": "film_1ts3xjp",
+    "titleCn": "艾瑞丝的忧夏 (4K)",
+    "titleOriginal": "HOLD ONTO ME (4K)",
+    "director": "米尔西尼·阿里斯迪杜",
+    "countryOrRegion": "塞浦路斯,丹麦,希腊",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_x5btxs",
+    "titleCn": "爱情是狗娘 (4K)",
+    "titleOriginal": "AMORES PERROS (4K)",
+    "director": "亚历杭德罗·冈萨雷斯·伊尼亚里图",
+    "countryOrRegion": "墨西哥",
+    "durationMin": 155
+  },
+  {
+    "filmUid": "film_6f1zfn",
+    "titleCn": "爱上平行时空的你",
+    "titleOriginal": "DRIVING ME CRAZY",
+    "director": "达里娅·列别杰娃",
+    "countryOrRegion": "俄罗斯",
+    "durationMin": 100
+  },
+  {
+    "filmUid": "film_1cj0cl8",
+    "titleCn": "安娜·玛尼亚尼的传奇人生",
+    "titleOriginal": "ANNA MAGNANI - THE UNTOLD STORY",
+    "director": "莫妮卡·格瑞托",
+    "countryOrRegion": "意大利",
+    "durationMin": 110
+  },
+  {
+    "filmUid": "film_1xz462b",
+    "titleCn": "安妮·霍尔 (4K)",
+    "titleOriginal": "ANNIE HALL (4K)",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_1w52xxi",
+    "titleCn": "暗流低语 (4K)",
+    "titleOriginal": "UNDERTONE (4K)",
+    "director": "伊恩·图阿松",
+    "countryOrRegion": "加拿大",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_1p52agq",
+    "titleCn": "暗夜哨声",
+    "titleOriginal": "THOSE WHO WHISTLE AFTER DARK",
+    "director": "皮纳尔·约尔甘吉奥卢",
+    "countryOrRegion": "土耳其",
+    "durationMin": 109
+  },
+  {
+    "filmUid": "film_1b9q8ce",
+    "titleCn": "奥利维亚与无声震波",
+    "titleOriginal": "OLIVIA AND THE INVISIBLE EARTHQUAKE",
+    "director": "艾琳·伊博拉·里佐",
+    "countryOrRegion": "西班牙",
+    "durationMin": 71
+  },
+  {
+    "filmUid": "film_1il3mgr",
+    "titleCn": "奥林匹斯的先驱",
+    "titleOriginal": "ROWING FOR GOLD",
+    "director": "阿尔乔姆·米哈尔科夫",
+    "countryOrRegion": "俄罗斯",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_rdcum7",
+    "titleCn": "八千里路云和月 (4K)",
+    "titleOriginal": "EIGHT THOUSAND LI OF CLOUD AND MOON (4K)",
+    "director": "史东山, 王为一",
+    "countryOrRegion": "中国",
+    "durationMin": 129
+  },
+  {
+    "filmUid": "film_r8pi90",
+    "titleCn": "巴山夜雨",
+    "titleOriginal": "EVENING RAIN",
+    "director": "吴永刚, 吴贻弓",
+    "countryOrRegion": "中国",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_rqzfew",
+    "titleCn": "扒手",
+    "titleOriginal": "PICKPOCKET",
+    "director": "罗伯特·布列松",
+    "countryOrRegion": "法国",
+    "durationMin": 76
+  },
+  {
+    "filmUid": "film_gayjzb",
+    "titleCn": "爸爸",
+    "titleOriginal": "PAPA",
+    "director": "翁子光",
+    "countryOrRegion": "中国香港",
+    "durationMin": 130
+  },
+  {
+    "filmUid": "film_61m4jy",
+    "titleCn": "爸妈不在家",
+    "titleOriginal": "ILO ILO",
+    "director": "陈哲艺",
+    "countryOrRegion": "新加坡",
+    "durationMin": 100
+  },
+  {
+    "filmUid": "film_hk4lkl",
+    "titleCn": "百里挑一",
+    "titleOriginal": "ONE IN A MILLION",
+    "director": "伊塔布・阿扎姆, 杰克・麦金尼斯",
+    "countryOrRegion": "英国",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_bsq3o",
+    "titleCn": "百鸟朝凤",
+    "titleOriginal": "SONG OF THE PHOENIX",
+    "director": "吴天明",
+    "countryOrRegion": "中国",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_1n9z0w2",
+    "titleCn": "柏林艳史",
+    "titleOriginal": "A FOREIGN AFFAIR",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 112
+  },
+  {
+    "filmUid": "film_1o5b9ix",
+    "titleCn": "伴我同行 (4K)",
+    "titleOriginal": "STAND BY ME (4K)",
+    "director": "罗伯·莱纳",
+    "countryOrRegion": "美国",
+    "durationMin": 89
+  },
+  {
+    "filmUid": "film_mkmg3l",
+    "titleCn": "被遗忘的树之歌",
+    "titleOriginal": "SONGS OF FORGOTTEN TREES",
+    "director": "阿努帕尔纳·罗伊",
+    "countryOrRegion": "印度",
+    "durationMin": 78
+  },
+  {
+    "filmUid": "film_uqi26h",
+    "titleCn": "奔赴维戈！",
+    "titleOriginal": "TO VIGO I GO!",
+    "director": "利里奥·费雷拉 / 卡伦·哈利",
+    "countryOrRegion": "巴西",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1al8t5o",
+    "titleCn": "本影行动 (XR)",
+    "titleOriginal": "THE UMBRA MISSION (XR)",
+    "director": "马修·巴普蒂斯塔, 蒂费娜·鲁斯唐",
+    "countryOrRegion": "加拿大",
+    "durationMin": 57
+  },
+  {
+    "filmUid": "film_12l8xtq",
+    "titleCn": "变形金刚：大电影 (DOLBY VISION/4K)",
+    "titleOriginal": "THE TRANSFORMERS: THE MOVIE (DOLBY VISION/4K)",
+    "director": "申能均",
+    "countryOrRegion": "美国",
+    "durationMin": 85
+  },
+  {
+    "filmUid": "film_11fqarq",
+    "titleCn": "别担心，爸爸！",
+    "titleOriginal": "NOTES UNHEARD",
+    "director": "顾筠",
+    "countryOrRegion": "中国",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_kq930a",
+    "titleCn": "冰山上的来客",
+    "titleOriginal": "VISITORS ON THE ICY MOUNTAIN",
+    "director": "赵心水",
+    "countryOrRegion": "中国",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_1mfyglm",
+    "titleCn": "不虚此行",
+    "titleOriginal": "ALL EARS",
+    "director": "刘伽茵",
+    "countryOrRegion": "中国",
+    "durationMin": 120
+  },
+  {
+    "filmUid": "film_1f19ugl",
+    "titleCn": "布玛",
+    "titleOriginal": "BOOMAH",
+    "director": "扎伊德·阿布·哈姆丹",
+    "countryOrRegion": "约旦,沙特阿拉伯",
+    "durationMin": 120
+  },
+  {
+    "filmUid": "film_y69p2z",
+    "titleCn": "藏在水箱里的人",
+    "titleOriginal": "SAFE EXIT",
+    "director": "穆罕默德·哈马德",
+    "countryOrRegion": "埃及,利比亚,突尼斯,卡塔尔,德国",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_16c40le",
+    "titleCn": "超级闹市",
+    "titleOriginal": "SUPERBUHEI",
+    "director": "约瑟夫·布兰德尔",
+    "countryOrRegion": "德国",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_stwc9o",
+    "titleCn": "车位",
+    "titleOriginal": "THE PARKING SPOT",
+    "director": "路易・戈德布",
+    "countryOrRegion": "加拿大",
+    "durationMin": 85
+  },
+  {
+    "filmUid": "film_t587ru",
+    "titleCn": "沉没",
+    "titleOriginal": "SINK",
+    "director": "扎因・杜莱",
+    "countryOrRegion": "约旦,卡塔尔,沙特阿拉伯,法国",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_1aovx1o",
+    "titleCn": "冲破黑暗谷 (IMAX/4K)",
+    "titleOriginal": "TOMMY (IMAX/4K)",
+    "director": "肯·罗素",
+    "countryOrRegion": "英国",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_1mhbpn9",
+    "titleCn": "触不可及 (4K)",
+    "titleOriginal": "YAN YANA (4K)",
+    "director": "默特·贝卡尔",
+    "countryOrRegion": "土耳其",
+    "durationMin": 149
+  },
+  {
+    "filmUid": "film_1qek937",
+    "titleCn": "传奇：演唱的猫王 (IMAX/4K)",
+    "titleOriginal": "EPiC:ELVIS PRESLEY IN CONCERT (IMAX/4K)",
+    "director": "巴兹·鲁赫曼",
+    "countryOrRegion": "美国",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1ovily7",
+    "titleCn": "创造人类 (4K)",
+    "titleOriginal": "CREATING A MAN (4K)",
+    "director": "穆拉特·杰里",
+    "countryOrRegion": "土耳其",
+    "durationMin": 157
+  },
+  {
+    "filmUid": "film_9nd75e",
+    "titleCn": "春 (4K)",
+    "titleOriginal": "PRIMAVERA (4K)",
+    "director": "达米亚诺·米基耶莱托",
+    "countryOrRegion": "法国,意大利",
+    "durationMin": 111
+  },
+  {
+    "filmUid": "film_1059gdr",
+    "titleCn": "春树",
+    "titleOriginal": "MOTHERTONGUE",
+    "director": "张律",
+    "countryOrRegion": "中国",
+    "durationMin": 123
+  },
+  {
+    "filmUid": "film_re4da4",
+    "titleCn": "大地双星",
+    "titleOriginal": "THE ART OF ADVENTURE",
+    "director": "艾莉森·里德",
+    "countryOrRegion": "加拿大",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_1lcz9bx",
+    "titleCn": "大河恋 (4K)",
+    "titleOriginal": "A RIVER RUNS THROUGH IT (4K)",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 124
+  },
+  {
+    "filmUid": "film_10hnj0k",
+    "titleCn": "大西洋",
+    "titleOriginal": "ATLANTIC RHAPSODY",
+    "director": "钟凯峰",
+    "countryOrRegion": "中国",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_1ygxm4h",
+    "titleCn": "大鱼海棠 (IMAX)",
+    "titleOriginal": "BIG FISH & BEGONIA (IMAX)",
+    "director": "梁旋, 张春",
+    "countryOrRegion": "中国",
+    "durationMin": 105
+  },
+  {
+    "filmUid": "film_1fiicf",
+    "titleCn": "戴珍珠耳环的少女",
+    "titleOriginal": "GIRL WITH A PEARL EARRING",
+    "director": "彼得·韦柏",
+    "countryOrRegion": "英国,卢森堡,法国,比利时,美国",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_5xs5sy",
+    "titleCn": "当哈利遇到莎莉 (4K)",
+    "titleOriginal": "WHEN HARRY MET SALLY… (4K)",
+    "director": "罗伯·莱纳",
+    "countryOrRegion": "美国",
+    "durationMin": 96
+  },
+  {
+    "filmUid": "film_1wj182s",
+    "titleCn": "党同伐异",
+    "titleOriginal": "INTOLERANCE: LOVE'S STRUGGLE THROUGHOUT THE AGES",
+    "director": "大卫·格里菲斯",
+    "countryOrRegion": "美国",
+    "durationMin": 168
+  },
+  {
+    "filmUid": "film_ywmyx2",
+    "titleCn": "刀马旦 (4K)",
+    "titleOriginal": "PEKING OPERA BLUES (4K)",
+    "director": "徐克",
+    "countryOrRegion": "中国香港",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_1yzqs26",
+    "titleCn": "倒扣的王牌",
+    "titleOriginal": "ACE IN THE HOLE",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 111
+  },
+  {
+    "filmUid": "film_1alos6k",
+    "titleCn": "德意志零年",
+    "titleOriginal": "GERMANY YEAR ZERO",
+    "director": "罗伯托·罗西里尼",
+    "countryOrRegion": "意大利,法国,德国",
+    "durationMin": 74
+  },
+  {
+    "filmUid": "film_l6wuxx",
+    "titleCn": "地下情",
+    "titleOriginal": "LOVE UNTO WASTE",
+    "director": "关锦鹏",
+    "countryOrRegion": "中国香港",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1l99nl4",
+    "titleCn": "第四幕",
+    "titleOriginal": "AFTERPIECE",
+    "director": "王德健",
+    "countryOrRegion": "中国香港",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_1rzw1n",
+    "titleCn": "电视台风云 (4K)",
+    "titleOriginal": "NETWORK (4K)",
+    "director": "西德尼·吕美特",
+    "countryOrRegion": "美国",
+    "durationMin": 122
+  },
+  {
+    "filmUid": "film_fkgvbw",
+    "titleCn": "东方之虎 (4K)",
+    "titleOriginal": "THE TIGER OF THE EAST (4K)",
+    "director": "豪尔赫·阿塞韦多·卡拉斯科",
+    "countryOrRegion": "智利",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_1j875k3",
+    "titleCn": "董夫人 (4K)",
+    "titleOriginal": "THE ARCH (4K)",
+    "director": "唐书璇",
+    "countryOrRegion": "中国香港",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_10xmmiy",
+    "titleCn": "动物园 (4K)",
+    "titleOriginal": "ZOO (4K)",
+    "director": "弗雷德里克·怀斯曼",
+    "countryOrRegion": "美国",
+    "durationMin": 131
+  },
+  {
+    "filmUid": "film_xnragm",
+    "titleCn": "都灵之马",
+    "titleOriginal": "THE TURIN HORSE",
+    "director": "贝拉·塔尔, 阿尼亚斯·赫拉尼茨基",
+    "countryOrRegion": "匈牙利,法国,德国,瑞士",
+    "durationMin": 155
+  },
+  {
+    "filmUid": "film_10suyhq",
+    "titleCn": "短片精选集1",
+    "titleOriginal": "SHORT FILM COLLECTION 1",
+    "director": "阿尔文·贝拉米诺, 凯拉·罗梅罗, 伊丽莎白·库佐夫尼克, 罗迪·德克斯特, 阿德南·拉杰夫, 米克尔·比约恩·克勒特",
+    "countryOrRegion": "菲律宾,爱沙尼亚,秘鲁,孟加拉国,丹麦",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_1ao8cvt",
+    "titleCn": "短片精选集2",
+    "titleOriginal": "SHORT FILM COLLECTION 2",
+    "director": "吴昊, 周圣崴, 屈靖凯, 王贝蒂, 刘致远, 赵千慧",
+    "countryOrRegion": "中国,美国",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_x9833u",
+    "titleCn": "短片精选集3",
+    "titleOriginal": "SHORT FILM COLLECTION 3",
+    "director": "安德烈埃·泽莱诺娃, 扬卡·法伊纳, 朱迪斯·奥尔多诺, 玛丽娜·维里克, 德米特里·莫西亚金, 玛丽·克诺夫, 卡罗琳娜·查比尔, 尼古拉斯·皮雷特, 约亨·拉尔, 康春燕, 利隆·托帕兹",
+    "countryOrRegion": "美国,匈牙利,瑞士,法国,比利时",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_cd8zh4",
+    "titleCn": "对比：肯·洛奇的生活和影片",
+    "titleOriginal": "VERSUS: THE LIFE AND FILMS OF KEN LOACH",
+    "director": "露易丝·奥斯蒙德",
+    "countryOrRegion": "英国",
+    "durationMin": 90
+  },
+  {
+    "filmUid": "film_1ywb2ol",
+    "titleCn": "对不起，我们错过了你",
+    "titleOriginal": "SORRY WE MISSED YOU",
+    "director": "肯·洛奇",
+    "countryOrRegion": "英国,法国,比利时",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_lexm9j",
+    "titleCn": "夺魂索 (4K)",
+    "titleOriginal": "ROPE (4K)",
+    "director": "阿尔弗雷德·希区柯克",
+    "countryOrRegion": "美国",
+    "durationMin": 81
+  },
+  {
+    "filmUid": "film_11zydl2",
+    "titleCn": "恶搞大片 (4K)",
+    "titleOriginal": "MOCKBUSTER (4K)",
+    "director": "安东尼・弗里思",
+    "countryOrRegion": "澳大利亚",
+    "durationMin": 90
+  },
+  {
+    "filmUid": "film_1ly3oxk",
+    "titleCn": "恩典 (4K)",
+    "titleOriginal": "GRACE (4K)",
+    "director": "保罗·索伦蒂诺",
+    "countryOrRegion": "意大利",
+    "durationMin": 133
+  },
+  {
+    "filmUid": "film_1hk1x3",
+    "titleCn": "发纸水谣",
+    "titleOriginal": "HAIR, PAPER, WATER…",
+    "director": "张明归, 尼古拉斯·格劳",
+    "countryOrRegion": "越南,比利时,法国",
+    "durationMin": 72
+  },
+  {
+    "filmUid": "film_5u8xzo",
+    "titleCn": "飞越疯人院（4K）",
+    "titleOriginal": "ONE FLEW OVER THE CUCKOO'S NEST (4K)",
+    "director": "米洛斯·福尔曼",
+    "countryOrRegion": "美国",
+    "durationMin": 135
+  },
+  {
+    "filmUid": "film_sknyvx",
+    "titleCn": "废墟之上",
+    "titleOriginal": "RUINS",
+    "director": "埃琳娜·切梅尔斯卡",
+    "countryOrRegion": "北马其顿,克罗地亚,斯洛文尼亚",
+    "durationMin": 78
+  },
+  {
+    "filmUid": "film_1pl2ie8",
+    "titleCn": "风暴边缘 (IMAX/4K)",
+    "titleOriginal": "STORMBOUND (IMAX/4K)",
+    "director": "米科·林",
+    "countryOrRegion": "美国",
+    "durationMin": 96
+  },
+  {
+    "filmUid": "film_16dvsqz",
+    "titleCn": "弗里达 (4K)",
+    "titleOriginal": "FRIDA (4K)",
+    "director": "卡拉·古铁雷斯",
+    "countryOrRegion": "美国",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_129ku2s",
+    "titleCn": "弗里德里希大街站的英雄",
+    "titleOriginal": "THE HERO OF FRIEDRICHSTRASSE STATION",
+    "director": "沃尔夫冈·贝克",
+    "countryOrRegion": "德国",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_5ja1tj",
+    "titleCn": "福地",
+    "titleOriginal": "THE PROMISED LAND",
+    "director": "安杰伊・瓦伊达",
+    "countryOrRegion": "波兰",
+    "durationMin": 170
+  },
+  {
+    "filmUid": "film_7n56v",
+    "titleCn": "父母姐弟 (4K)",
+    "titleOriginal": "FATHER MOTHER SISTER BROTHER (4K)",
+    "director": "吉姆·贾木许",
+    "countryOrRegion": "美国,爱尔兰,法国",
+    "durationMin": 111
+  },
+  {
+    "filmUid": "film_1vbvdy",
+    "titleCn": "父影之下",
+    "titleOriginal": "MY FATHER'S SHADOW",
+    "director": "阿基诺拉·戴维斯",
+    "countryOrRegion": "英国,尼日利亚,爱尔兰",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_w8lkwy",
+    "titleCn": "甘达星人 (4K)",
+    "titleOriginal": "GANDAHAR (4K)",
+    "director": "阿内·拉鲁",
+    "countryOrRegion": "法国",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_9gubzl",
+    "titleCn": "甘泉玛侬 (4K)",
+    "titleOriginal": "MANON OF THE SPRING (4K)",
+    "director": "克劳德·贝里",
+    "countryOrRegion": "瑞士,法国,意大利",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_tsi9mt",
+    "titleCn": "冈仁波齐",
+    "titleOriginal": "PATHS OF THE SOUL",
+    "director": "张杨",
+    "countryOrRegion": "中国",
+    "durationMin": 118
+  },
+  {
+    "filmUid": "film_oh0d5t",
+    "titleCn": "高中 (4K)",
+    "titleOriginal": "HIGH SCHOOL (4K)",
+    "director": "弗雷德里克·怀斯曼",
+    "countryOrRegion": "美国",
+    "durationMin": 76
+  },
+  {
+    "filmUid": "film_10eiupr",
+    "titleCn": "狗阵",
+    "titleOriginal": "BLACK DOG",
+    "director": "管虎",
+    "countryOrRegion": "中国",
+    "durationMin": 116
+  },
+  {
+    "filmUid": "film_1wmdae0",
+    "titleCn": "咕咕呱呱 (4K)",
+    "titleOriginal": "COO COO QUARK QUARK (4K)",
+    "director": "祝新",
+    "countryOrRegion": "中国",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1whg6p6",
+    "titleCn": "关于母亲 (4K)",
+    "titleOriginal": "ABOUT THE MOTHER (4K)",
+    "director": "碧斯拉・贝尔贝尔",
+    "countryOrRegion": "土耳其",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_1ozm8md",
+    "titleCn": "滚石乐队 至臻现场 (IMAX/4K)",
+    "titleOriginal": "ROLLING STONES: AT THE MAX (IMAX/4K)",
+    "director": "诺埃尔·阿尔尚博, 朱利安·邓波, 大卫·道格拉斯, 罗曼·克罗托, 克里斯汀·斯特兰德",
+    "countryOrRegion": "爱尔兰,加拿大,美国",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_cvzcjy",
+    "titleCn": "果然",
+    "titleOriginal": "GUO RAN",
+    "director": "李冬梅",
+    "countryOrRegion": "中国",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_1badjqz",
+    "titleCn": "哈利·波特与阿兹卡班的囚徒",
+    "titleOriginal": "HARRY POTTER AND THE PRISONER OF AZKABAN",
+    "director": "阿方索·卡隆",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 142
+  },
+  {
+    "filmUid": "film_156v55m",
+    "titleCn": "哈利·波特与凤凰社",
+    "titleOriginal": "HARRY POTTER AND THE ORDER OF THE PHOENIX",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 138
+  },
+  {
+    "filmUid": "film_1sejr2x",
+    "titleCn": "哈利·波特与混血王子",
+    "titleOriginal": "HARRY POTTER AND THE HALF-BLOOD PRINCE",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 154
+  },
+  {
+    "filmUid": "film_1otkfi8",
+    "titleCn": "哈利·波特与火焰杯",
+    "titleOriginal": "HARRY POTTER AND THE GOBLET OF FIRE",
+    "director": "迈克·内威尔",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 157
+  },
+  {
+    "filmUid": "film_19twqof",
+    "titleCn": "哈利·波特与密室 (4K)",
+    "titleOriginal": "HARRY POTTER AND THE CHAMBER OF SECRETS (4K)",
+    "director": "克里斯·哥伦布",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 161
+  },
+  {
+    "filmUid": "film_1e04mry",
+    "titleCn": "哈利·波特与魔法石 (4K)",
+    "titleOriginal": "HARRY POTTER AND THE SORCERER'S STONE (4K)",
+    "director": "克里斯·哥伦布",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 153
+  },
+  {
+    "filmUid": "film_7hqnyf",
+    "titleCn": "哈利·波特与死亡圣器 (上）",
+    "titleOriginal": "HARRY POTTER AND THE DEATHLY HALLOWS: PART 1",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 147
+  },
+  {
+    "filmUid": "film_3u02jn",
+    "titleCn": "哈利·波特与死亡圣器 (下）",
+    "titleOriginal": "HARRY POTTER AND THE DEATHLY HALLOWS: PART 2",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 131
+  },
+  {
+    "filmUid": "film_1mfosps",
+    "titleCn": "哈莉玛",
+    "titleOriginal": "HALIMA",
+    "director": "亚辛·伊德里西",
+    "countryOrRegion": "摩洛哥",
+    "durationMin": 85
+  },
+  {
+    "filmUid": "film_pz0spo",
+    "titleCn": "海底沙漠",
+    "titleOriginal": "DESERT BENEATH THE OCEAN",
+    "director": "徐敏, 谭迪文",
+    "countryOrRegion": "中国",
+    "durationMin": 96
+  },
+  {
+    "filmUid": "film_hfxvff",
+    "titleCn": "海上花 (4K)",
+    "titleOriginal": "FLOWERS OF SHANGHAI (4K)",
+    "director": "侯孝贤",
+    "countryOrRegion": "中国台湾,日本",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_1rkk8cg",
+    "titleCn": "海洋",
+    "titleOriginal": "OCEANS",
+    "director": "雅克·贝汉, 雅克·克鲁奥德",
+    "countryOrRegion": "法国,西班牙,美国,瑞士,阿联酋,摩纳哥",
+    "durationMin": 104
+  },
+  {
+    "filmUid": "film_zbpzvb",
+    "titleCn": "海之子",
+    "titleOriginal": "SEA SONS",
+    "director": "丹尼尔・梅尔库洛夫",
+    "countryOrRegion": "俄罗斯",
+    "durationMin": 78
+  },
+  {
+    "filmUid": "film_161iukb",
+    "titleCn": "憨丁钱路慌",
+    "titleOriginal": "DANTE",
+    "director": "琳达·汉巴克",
+    "countryOrRegion": "瑞典,挪威,丹麦",
+    "durationMin": 76
+  },
+  {
+    "filmUid": "film_1pzy02r",
+    "titleCn": "好女儿",
+    "titleOriginal": "THE GOOD DAUGHTER",
+    "director": "茱莉亚·德·帕兹",
+    "countryOrRegion": "西班牙",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_1ewhgqs",
+    "titleCn": "好人寥寥 (4K)",
+    "titleOriginal": "A FEW GOOD MEN (4K)",
+    "director": "罗伯·莱纳",
+    "countryOrRegion": "美国",
+    "durationMin": 138
+  },
+  {
+    "filmUid": "film_rwmglv",
+    "titleCn": "核",
+    "titleOriginal": "AMOEBA",
+    "director": "陈思攸",
+    "countryOrRegion": "新加坡,荷兰,法国,西班牙,韩国",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_1rmfxyq",
+    "titleCn": "黑暗之心",
+    "titleOriginal": "HEART OF DARKNESS",
+    "director": "罗热里奥·努内斯",
+    "countryOrRegion": "巴西",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_1te8cik",
+    "titleCn": "黑色电话2 (4K)",
+    "titleOriginal": "BLACK PHONE 2 (4K)",
+    "director": "斯科特·德瑞克森",
+    "countryOrRegion": "美国",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_o7e2yz",
+    "titleCn": "红色娘子军 (4K)",
+    "titleOriginal": "THE RED DETACHMENT OF WOMEN (4K)",
+    "director": "谢晋",
+    "countryOrRegion": "中国",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_dlvaoa",
+    "titleCn": "幻时之境",
+    "titleOriginal": "THE LAND OF SOMETIMES",
+    "director": "莱昂·乔森",
+    "countryOrRegion": "英国",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_gzumg6",
+    "titleCn": "黄河绝恋",
+    "titleOriginal": "LOVER’S GRIEF OVER THE YELLOW RIVER",
+    "director": "冯小宁",
+    "countryOrRegion": "中国",
+    "durationMin": 111
+  },
+  {
+    "filmUid": "film_106pybh",
+    "titleCn": "黄色领带",
+    "titleOriginal": "THE YELLOW TIE",
+    "director": "塞尔吉·约安·切利比达克",
+    "countryOrRegion": "罗马尼亚",
+    "durationMin": 145
+  },
+  {
+    "filmUid": "film_5ax5bd",
+    "titleCn": "灰烬与钻石",
+    "titleOriginal": "ASHES AND DIAMONDS",
+    "director": "安杰伊・瓦伊达",
+    "countryOrRegion": "波兰",
+    "durationMin": 104
+  },
+  {
+    "filmUid": "film_yrjgza",
+    "titleCn": "火遮眼",
+    "titleOriginal": "THE FURIOUS",
+    "director": "谷垣健治",
+    "countryOrRegion": "中国香港,中国内地",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_12bc6u7",
+    "titleCn": "积木人生",
+    "titleOriginal": "THE PREFAB PEOPLE",
+    "director": "贝拉·塔尔",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 77
+  },
+  {
+    "filmUid": "film_15k5hbo",
+    "titleCn": "吉尔吉斯少年行",
+    "titleOriginal": "THE ADOPTED SON",
+    "director": "阿克坦·阿布德卡雷科夫",
+    "countryOrRegion": "吉尔吉斯斯坦,法国",
+    "durationMin": 78
+  },
+  {
+    "filmUid": "film_1jnf3lq",
+    "titleCn": "吉光",
+    "titleOriginal": "CASSOWARY",
+    "director": "张撼依",
+    "countryOrRegion": "中国",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_1cp6d1z",
+    "titleCn": "吉塔姜利·饶动画短片合集",
+    "titleOriginal": "GITANJALI RAO SHORT FILM COLLECTION",
+    "director": "吉塔姜利·饶",
+    "countryOrRegion": "印度",
+    "durationMin": 65
+  },
+  {
+    "filmUid": "film_wmbgol",
+    "titleCn": "寂静的朋友",
+    "titleOriginal": "SILENT FRIEND",
+    "director": "伊尔蒂科·茵叶蒂",
+    "countryOrRegion": "德国,匈牙利,法国,中国",
+    "durationMin": 147
+  },
+  {
+    "filmUid": "film_10priz5",
+    "titleCn": "寂静终点",
+    "titleOriginal": "BENIGNO",
+    "director": "戴维·鲍特",
+    "countryOrRegion": "西班牙",
+    "durationMin": 70
+  },
+  {
+    "filmUid": "film_olwn33",
+    "titleCn": "加鲁达：勇敢去梦",
+    "titleOriginal": "GARUDA: DARE TO DREAM",
+    "director": "罗尼·加尼",
+    "countryOrRegion": "印度尼西亚",
+    "durationMin": 79
+  },
+  {
+    "filmUid": "film_18jg4r",
+    "titleCn": "家庭生活",
+    "titleOriginal": "FAMILY LIFE",
+    "director": "肯·洛奇",
+    "countryOrRegion": "英国",
+    "durationMin": 109
+  },
+  {
+    "filmUid": "film_3ftvxj",
+    "titleCn": "假凤虚凰",
+    "titleOriginal": "PHONY PHOENIXES",
+    "director": "黄佐临",
+    "countryOrRegion": "中国",
+    "durationMin": 92
+  },
+  {
+    "filmUid": "film_938z38",
+    "titleCn": "匠心罪案：丽兹·波顿宅邸谋杀案 (XR)",
+    "titleOriginal": "CRAFTING CRIMES: THE LIZZIE BORDEN HOUSE (XR)",
+    "director": "克洛伊·罗舍勒伊",
+    "countryOrRegion": "法国",
+    "durationMin": 20
+  },
+  {
+    "filmUid": "film_gswu32",
+    "titleCn": "匠心罪案：蒙娜丽莎劫案 (XR)",
+    "titleOriginal": "CRAFTING CRIMES: THE MONA LISA HEIST (XR)",
+    "director": "克洛伊·罗舍勒伊",
+    "countryOrRegion": "法国",
+    "durationMin": 20
+  },
+  {
+    "filmUid": "film_1wn15qv",
+    "titleCn": "匠心罪案：仙境谋杀案 (XR)",
+    "titleOriginal": "CRAFTING CRIMES: THE WONDERLAND MURDERS (XR)",
+    "director": "克洛伊·罗舍勒伊",
+    "countryOrRegion": "法国",
+    "durationMin": 20
+  },
+  {
+    "filmUid": "film_xpcr4s",
+    "titleCn": "郊区的鸟",
+    "titleOriginal": "SUBURBAN BIRDS",
+    "director": "仇晟",
+    "countryOrRegion": "",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_w9leo3",
+    "titleCn": "接近终点 (4K)",
+    "titleOriginal": "SIRAT (4K)",
+    "director": "奥利维尔·拉克谢",
+    "countryOrRegion": "法国,西班牙",
+    "durationMin": 115
+  },
+  {
+    "filmUid": "film_lcrjy5",
+    "titleCn": "姐，上马",
+    "titleOriginal": "A PLACE IN THE RING",
+    "director": "安妮·斯韦加德·伦德",
+    "countryOrRegion": "丹麦",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_4gkcob",
+    "titleCn": "金多宝",
+    "titleOriginal": "THE SNOWBALL ON A SUNNY DAY",
+    "director": "翁子光",
+    "countryOrRegion": "中国香港",
+    "durationMin": 132
+  },
+  {
+    "filmUid": "film_1osjwhr",
+    "titleCn": "禁忌：埃贡・席勒",
+    "titleOriginal": "TABOO. EGON SCHIELE",
+    "director": "米凯莱·马利",
+    "countryOrRegion": "意大利",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_v72ipa",
+    "titleCn": "鲸鱼马戏团 (4K)",
+    "titleOriginal": "WERKMEISTER HARMONIES (4K)",
+    "director": "贝拉·塔尔, 阿尼亚斯·赫拉尼茨基",
+    "countryOrRegion": "匈牙利,德国,法国",
+    "durationMin": 147
+  },
+  {
+    "filmUid": "film_1mbt12j",
+    "titleCn": "镜的第三乐章 (4K)",
+    "titleOriginal": "MIRRORS NO. 3 (4K)",
+    "director": "克里斯蒂安·佩措尔德",
+    "countryOrRegion": "德国",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_1hn552q",
+    "titleCn": "九庙上天堂",
+    "titleOriginal": "9 TEMPLES TO HEAVEN",
+    "director": "索波特·智德瓜索泼瑟",
+    "countryOrRegion": "泰国",
+    "durationMin": 141
+  },
+  {
+    "filmUid": "film_137swc2",
+    "titleCn": "居巢",
+    "titleOriginal": "FAMILY NEST",
+    "director": "贝拉·塔尔",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_lyhnq8",
+    "titleCn": "局外人",
+    "titleOriginal": "THE STRANGER",
+    "director": "弗朗索瓦·欧容",
+    "countryOrRegion": "法国,比利时,摩洛哥",
+    "durationMin": 122
+  },
+  {
+    "filmUid": "film_26dcis",
+    "titleCn": "局外人之名",
+    "titleOriginal": "THE ARAB",
+    "director": "马利克·本斯梅尔",
+    "countryOrRegion": "阿尔及利亚,法国,瑞士,沙特阿拉伯,比利时",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_1359q3u",
+    "titleCn": "剧院魅影：25周年纪念演出",
+    "titleOriginal": "PHANTOM OF THE OPERA AT THE ROYAL ALBERT HALL: IN CELEBRATION OF 25 YEARS",
+    "director": "尼克·莫里斯",
+    "countryOrRegion": "英国",
+    "durationMin": 160
+  },
+  {
+    "filmUid": "film_ziq142",
+    "titleCn": "卡拉马佐夫兄弟 (4K)",
+    "titleOriginal": "THE BROTHERS KARAMAZOV (4K)",
+    "director": "基里尔·拉夫罗夫, 伊万·佩里耶夫, 米哈伊尔·乌里扬诺夫",
+    "countryOrRegion": "苏联",
+    "durationMin": 229
+  },
+  {
+    "filmUid": "film_1e3u7i0",
+    "titleCn": "开罗车站 (4K)",
+    "titleOriginal": "CAIRO STATION (4K)",
+    "director": "尤瑟夫·夏因",
+    "countryOrRegion": "埃及",
+    "durationMin": 77
+  },
+  {
+    "filmUid": "film_w7xbsb",
+    "titleCn": "开幕红毯直播及开幕影片《第四幕》放映",
+    "titleOriginal": "Opening Red Carpet Live & AFTERPIECE Screening",
+    "director": "",
+    "countryOrRegion": "中国",
+    "durationMin": 225
+  },
+  {
+    "filmUid": "film_1kj2t9s",
+    "titleCn": "开天辟地",
+    "titleOriginal": "THE CREATION OF A WORLD",
+    "director": "李歇浦",
+    "countryOrRegion": "中国",
+    "durationMin": 169
+  },
+  {
+    "filmUid": "film_1g6ano3",
+    "titleCn": "凯德警长 (4K)",
+    "titleOriginal": "THE CHASE (4K)",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 134
+  },
+  {
+    "filmUid": "film_2uyhed",
+    "titleCn": "看得见风景的房间 (4K)",
+    "titleOriginal": "A ROOM WITH A VIEW (4K)",
+    "director": "詹姆斯·伊沃里",
+    "countryOrRegion": "英国",
+    "durationMin": 118
+  },
+  {
+    "filmUid": "film_1mpygce",
+    "titleCn": "科隆女孩",
+    "titleOriginal": "THE GIRL FROM KÖLN",
+    "director": "伊多·弗卢克",
+    "countryOrRegion": "美国,德国,比利时,波兰",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_l1imub",
+    "titleCn": "空中大灌篮 (4K)",
+    "titleOriginal": "SPACE JAM (4K)",
+    "director": "乔·皮特卡",
+    "countryOrRegion": "美国",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_11szg4z",
+    "titleCn": "恐怖分子",
+    "titleOriginal": "THE TERRORIST",
+    "director": "杨德昌",
+    "countryOrRegion": "中国台湾",
+    "durationMin": 112
+  },
+  {
+    "filmUid": "film_1d4qgte",
+    "titleCn": "扣篮梦工厂 (4K)",
+    "titleOriginal": "THE AMERICAN DREAM (4K)",
+    "director": "安东尼·马尔西阿诺",
+    "countryOrRegion": "法国",
+    "durationMin": 126
+  },
+  {
+    "filmUid": "film_59x2ma",
+    "titleCn": "来自伦敦的男人",
+    "titleOriginal": "THE MAN FROM LONDON",
+    "director": "贝拉·塔尔, 阿尼亚斯·赫拉尼茨基",
+    "countryOrRegion": "匈牙利,德国,法国",
+    "durationMin": 139
+  },
+  {
+    "filmUid": "film_1gyaa4g",
+    "titleCn": "浪浪山小妖怪",
+    "titleOriginal": "NOBODY",
+    "director": "於水",
+    "countryOrRegion": "中国",
+    "durationMin": 119
+  },
+  {
+    "filmUid": "film_1tuci9w",
+    "titleCn": "浪淘沙",
+    "titleOriginal": "WAVES WASHING THE SAND",
+    "director": "吴永刚",
+    "countryOrRegion": "中国",
+    "durationMin": 73
+  },
+  {
+    "filmUid": "film_tv0h68",
+    "titleCn": "老橡树酒馆",
+    "titleOriginal": "THE OLD OAK",
+    "director": "肯·洛奇",
+    "countryOrRegion": "英国,法国,比利时",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_1dj8yyf",
+    "titleCn": "勒克瑙之花 (4K)",
+    "titleOriginal": "UMRAO JAAN (4K)",
+    "director": "穆扎法尔·阿里",
+    "countryOrRegion": "印度",
+    "durationMin": 146
+  },
+  {
+    "filmUid": "film_8anom4",
+    "titleCn": "离开拉斯维加斯 (4K)",
+    "titleOriginal": "LEAVING LAS VEGAS (4K)",
+    "director": "迈克·菲吉斯",
+    "countryOrRegion": "美国",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_1vewls",
+    "titleCn": "罹难登山客旅馆 (4K)",
+    "titleOriginal": "DEAD MOUNTAINEER’S HOTEL (4K)",
+    "director": "格里戈里·克罗曼诺夫",
+    "countryOrRegion": "苏联",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_678md3",
+    "titleCn": "礼拜天 (4K)",
+    "titleOriginal": "SUNDAYS (4K)",
+    "director": "阿劳达·鲁伊斯·德·阿苏阿",
+    "countryOrRegion": "西班牙,法国",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_1gcibym",
+    "titleCn": "莉娜·冯·多伦动画短片合集",
+    "titleOriginal": "Lena von Döhren SHORT FILM COLLECTION",
+    "director": "莉娜·冯·多伦",
+    "countryOrRegion": "瑞士",
+    "durationMin": 38
+  },
+  {
+    "filmUid": "film_1sqcj4w",
+    "titleCn": "恋恋山城 (4K)",
+    "titleOriginal": "JEAN DE FLORETTE (4K)",
+    "director": "克劳德·贝里",
+    "countryOrRegion": "法国,瑞士,意大利",
+    "durationMin": 122
+  },
+  {
+    "filmUid": "film_1n2rf6b",
+    "titleCn": "猎人之月",
+    "titleOriginal": "HUNTER'S MOON",
+    "director": "里德哈姆·詹夫",
+    "countryOrRegion": "印度,德国",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_1wygcko",
+    "titleCn": "临终祷文 (4K)",
+    "titleOriginal": "A PRAYER FOR THE DYING (4K)",
+    "director": "达拉·范·杜森",
+    "countryOrRegion": "挪威,英国,瑞典,希腊",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_162ia22",
+    "titleCn": "刘三姐",
+    "titleOriginal": "THIRD SISTER LIU",
+    "director": "苏里",
+    "countryOrRegion": "中国",
+    "durationMin": 119
+  },
+  {
+    "filmUid": "film_2atfll",
+    "titleCn": "流浪北极熊 (4K)",
+    "titleOriginal": "FROST WITHOUT SNOW AND ICE (4K)",
+    "director": "阿斯盖尔・赫尔格斯塔德",
+    "countryOrRegion": "挪威",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_1finwp9",
+    "titleCn": "龙凤配 (4K)",
+    "titleOriginal": "SABRINA (4K)",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_lfjwff",
+    "titleCn": "笼民 (4K)",
+    "titleOriginal": "CAGEMAN (4K)",
+    "director": "张之亮",
+    "countryOrRegion": "中国香港",
+    "durationMin": 145
+  },
+  {
+    "filmUid": "film_11f4pga",
+    "titleCn": "路易莎的沙漠 (4K)",
+    "titleOriginal": "LUIZA'S DESERT (4K)",
+    "director": "阿兰・米纳斯",
+    "countryOrRegion": "巴西,英国",
+    "durationMin": 101
+  },
+  {
+    "filmUid": "film_s6rv77",
+    "titleCn": "乱点鸳鸯谱 (4K)",
+    "titleOriginal": "THE MISFITS (4K)",
+    "director": "约翰·休斯顿",
+    "countryOrRegion": "美国",
+    "durationMin": 125
+  },
+  {
+    "filmUid": "film_kkr217",
+    "titleCn": "乱世孤儿 (4K)",
+    "titleOriginal": "ORPHAN (4K)",
+    "director": "拉斯洛·奈迈施",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 133
+  },
+  {
+    "filmUid": "film_crfn76",
+    "titleCn": "轮迹浮生",
+    "titleOriginal": "WHEELS OF FORGOTTEN DREAMS",
+    "director": "米洛斯·柳博米罗维奇, 达尼洛·拉佐维奇",
+    "countryOrRegion": "塞尔维亚,保加利亚,克罗地亚",
+    "durationMin": 81
+  },
+  {
+    "filmUid": "film_51ciod",
+    "titleCn": "罗伯托·罗西里尼：即兴人生",
+    "titleOriginal": "ROBERTO ROSSELLINI, LIVING WITHOUT A SCRIPT",
+    "director": "伊拉利亚·德·劳伦蒂斯 / 拉斐尔·布鲁内蒂 / 安德里亚·保罗·马萨拉",
+    "countryOrRegion": "意大利,拉脱维亚",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_s7m051",
+    "titleCn": "罗目的黄昏",
+    "titleOriginal": "GLOAMING IN LUOMU",
+    "director": "张律",
+    "countryOrRegion": "中国",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_35zibv",
+    "titleCn": "罗斯 (4K)",
+    "titleOriginal": "ROSE (4K)",
+    "director": "马库斯·施莱泽",
+    "countryOrRegion": "奥地利,德国",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_1u8guuv",
+    "titleCn": "落叶球",
+    "titleOriginal": "DRY LEAF",
+    "director": "亚历山大·科贝里泽",
+    "countryOrRegion": "德国",
+    "durationMin": 187
+  },
+  {
+    "filmUid": "film_10305r0",
+    "titleCn": "妈样年华",
+    "titleOriginal": "BIRD OF PARADISE",
+    "director": "胡翠兒",
+    "countryOrRegion": "中国香港",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_53poup",
+    "titleCn": "马拉加街夕阳红",
+    "titleOriginal": "CALLE MALAGA",
+    "director": "玛丽亚姆·图扎尼",
+    "countryOrRegion": "法国,摩洛哥,西班牙,德国,比利时",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_6v5qta",
+    "titleCn": "马塞尔·帕尼奥尔的华丽人生",
+    "titleOriginal": "A MAGNIFICENT LIFE",
+    "director": "希尔万·肖默",
+    "countryOrRegion": "法国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_vcxc24",
+    "titleCn": "玛戈王后 (4K)",
+    "titleOriginal": "QUEEN MARGOT (4K)",
+    "director": "帕特里斯·夏侯",
+    "countryOrRegion": "法国,德国,意大利",
+    "durationMin": 159
+  },
+  {
+    "filmUid": "film_1012hy8",
+    "titleCn": "玛丽·安宁：化石猎人",
+    "titleOriginal": "MARY ANNING",
+    "director": "马塞尔·巴雷利",
+    "countryOrRegion": "瑞士",
+    "durationMin": 73
+  },
+  {
+    "filmUid": "film_ifcbxw",
+    "titleCn": "麦哲伦 (4K)",
+    "titleOriginal": "MAGELLAN (4K)",
+    "director": "拉夫・迪亚兹",
+    "countryOrRegion": "菲律宾,西班牙,葡萄牙,法国,中国台湾",
+    "durationMin": 163
+  },
+  {
+    "filmUid": "film_vzejmf",
+    "titleCn": "满盘皆忙",
+    "titleOriginal": "FULL PLATE",
+    "director": "塔妮莎·查特吉",
+    "countryOrRegion": "印度",
+    "durationMin": 109
+  },
+  {
+    "filmUid": "film_vr2i8j",
+    "titleCn": "盲女与大象 (4K)",
+    "titleOriginal": "THE BLIND GIRL AND AN ELEPHANT (4K)",
+    "director": "伊斯提亚克·艾哈迈德·齐哈德",
+    "countryOrRegion": "孟加拉国,德国",
+    "durationMin": 81
+  },
+  {
+    "filmUid": "film_3jiwqa",
+    "titleCn": "茫然女王 (4K)",
+    "titleOriginal": "QUEEN AT SEA (4K)",
+    "director": "兰斯·汉默",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 122
+  },
+  {
+    "filmUid": "film_vy7dw3",
+    "titleCn": "蒙比公主的回忆 (4K)",
+    "titleOriginal": "MEMORY OF PRINCESS MUMBI (4K)",
+    "director": "达米安·奥塞尔",
+    "countryOrRegion": "肯尼亚,瑞士,沙特阿拉伯",
+    "durationMin": 81
+  },
+  {
+    "filmUid": "film_fdgdxb",
+    "titleCn": "梦想情景",
+    "titleOriginal": "DREAM SCENARIO",
+    "director": "克里斯托弗·博格利",
+    "countryOrRegion": "美国",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_yxemxj",
+    "titleCn": "梦寻苏毗女儿国",
+    "titleOriginal": "SUMPA KINGDOM",
+    "director": "拉华加",
+    "countryOrRegion": "中国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_nspzov",
+    "titleCn": "梦中花园",
+    "titleOriginal": "THE GARDEN WE DREAMED",
+    "director": "华金·德尔·帕索",
+    "countryOrRegion": "墨西哥",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_ngy8cc",
+    "titleCn": "迷失的露西 (4K)",
+    "titleOriginal": "LUCY LOST (4K)",
+    "director": "奥利维尔·克莱尔特",
+    "countryOrRegion": "法国",
+    "durationMin": 90
+  },
+  {
+    "filmUid": "film_10yny6b",
+    "titleCn": "迷雾之海的莉迪亚 (4K)",
+    "titleOriginal": "LYDIA & THE MIST RIDER (4K)",
+    "director": "埃米莉·罗萨斯, 菲利普·阿瑟诺·布西耶尔, 南希·佛罗伦萨·萨瓦尔",
+    "countryOrRegion": "加拿大",
+    "durationMin": 85
+  },
+  {
+    "filmUid": "film_sz8exy",
+    "titleCn": "蔑视 (4K)",
+    "titleOriginal": "CONTEMPT (4K)",
+    "director": "",
+    "countryOrRegion": "法国,意大利",
+    "durationMin": 104
+  },
+  {
+    "filmUid": "film_db3q66",
+    "titleCn": "明天提问",
+    "titleOriginal": "CLASSMATES",
+    "director": "翁贝托・卡尔泰尼",
+    "countryOrRegion": "意大利",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_lfbfh8",
+    "titleCn": "魔女嘉莉 (4K)",
+    "titleOriginal": "CARRIE (4K)",
+    "director": "布莱恩·德·帕尔玛",
+    "countryOrRegion": "美国",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_ve1dwh",
+    "titleCn": "莫扎特传 (4K)",
+    "titleOriginal": "AMADEUS (4K)",
+    "director": "米洛斯·福尔曼",
+    "countryOrRegion": "美国,法国",
+    "durationMin": 161
+  },
+  {
+    "filmUid": "film_1qq53xj",
+    "titleCn": "母鸡 (4K)",
+    "titleOriginal": "HEN (4K)",
+    "director": "乔治·巴勒菲",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_ci73th",
+    "titleCn": "母亲",
+    "titleOriginal": "MOTHER",
+    "director": "弗谢沃罗德·普多夫金",
+    "countryOrRegion": "苏联",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_vsqhvy",
+    "titleCn": "木瓜行纪",
+    "titleOriginal": "PAPAYA",
+    "director": "普里西拉·凯伦",
+    "countryOrRegion": "巴西",
+    "durationMin": 74
+  },
+  {
+    "filmUid": "film_1qr3iju",
+    "titleCn": "那山那人那狗",
+    "titleOriginal": "POSTMEN IN THE MOUNTAINS",
+    "director": "霍建起",
+    "countryOrRegion": "中国",
+    "durationMin": 89
+  },
+  {
+    "filmUid": "film_1rhqpq2",
+    "titleCn": "娜西莎的遗愿",
+    "titleOriginal": "NARCISA'S WILL",
+    "director": "克拉丽莎·阿佩尔特, 丹尼尔·迪亚斯",
+    "countryOrRegion": "巴西",
+    "durationMin": 85
+  },
+  {
+    "filmUid": "film_yamu0b",
+    "titleCn": "南非沙漠惊魂记 (4K)",
+    "titleOriginal": "THE TREK (4K)",
+    "director": "米凯尔·亚当",
+    "countryOrRegion": "南非",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_sifzsk",
+    "titleCn": "南国再见，南国 (4K)",
+    "titleOriginal": "GOODBYE SOUTH, GOODBYE (4K)",
+    "director": "侯孝贤",
+    "countryOrRegion": "中国台湾,日本",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_po3idx",
+    "titleCn": "内华达之瑰 (4K)",
+    "titleOriginal": "ROSE OF NEVADA (4K)",
+    "director": "马克·詹金",
+    "countryOrRegion": "英国",
+    "durationMin": 115
+  },
+  {
+    "filmUid": "film_hzvogp",
+    "titleCn": "尼娜与萝扎",
+    "titleOriginal": "NINA ROZA",
+    "director": "詹妮薇芙·杜鲁德-代·塞尔斯",
+    "countryOrRegion": "加拿大,意大利,保加利亚,比利时",
+    "durationMin": 104
+  },
+  {
+    "filmUid": "film_1s6kqsf",
+    "titleCn": "逆女如山",
+    "titleOriginal": "SHAPE OF MOMO",
+    "director": "特丽贝妮·拉伊",
+    "countryOrRegion": "印度",
+    "durationMin": 115
+  },
+  {
+    "filmUid": "film_eo6dup",
+    "titleCn": "纽伦堡 (4K)",
+    "titleOriginal": "NUREMBERG (4K)",
+    "director": "詹姆斯·范德比尔特",
+    "countryOrRegion": "美国",
+    "durationMin": 149
+  },
+  {
+    "filmUid": "film_1q7jvl9",
+    "titleCn": "纽约，纽约 (4K)",
+    "titleOriginal": "NEW YORK, NEW YORK (4K)",
+    "director": "马丁·斯科塞斯",
+    "countryOrRegion": "美国",
+    "durationMin": 164
+  },
+  {
+    "filmUid": "film_1rdrhk8",
+    "titleCn": "泡泡骑士珍宝",
+    "titleOriginal": "JUMBO",
+    "director": "瑞安·阿德里安迪",
+    "countryOrRegion": "印度尼西亚",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_1g3smsh",
+    "titleCn": "泡泡糖女孩",
+    "titleOriginal": "AH GIRL",
+    "director": "洪玉桔",
+    "countryOrRegion": "新加坡",
+    "durationMin": 100
+  },
+  {
+    "filmUid": "film_1e9cpen",
+    "titleCn": "配角 (4K)",
+    "titleOriginal": "SUPPORTING ROLE (4K)",
+    "director": "安娜·乌鲁沙泽",
+    "countryOrRegion": "格鲁吉亚,爱沙尼亚",
+    "durationMin": 141
+  },
+  {
+    "filmUid": "film_vwloji",
+    "titleCn": "怦然心动",
+    "titleOriginal": "FLIPPED",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 90
+  },
+  {
+    "filmUid": "film_fbebis",
+    "titleCn": "骗中骗 (4K)",
+    "titleOriginal": "THE STING (4K)",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 129
+  },
+  {
+    "filmUid": "film_1dv99cr",
+    "titleCn": "贫民窟的百万富翁",
+    "titleOriginal": "SLUMDOG MILLIONAIRE",
+    "director": "丹尼·博伊尔, 洛芙琳·坦丹",
+    "countryOrRegion": "英国",
+    "durationMin": 116
+  },
+  {
+    "filmUid": "film_1bnv5g2",
+    "titleCn": "破碎的声线 (4K)",
+    "titleOriginal": "BROKEN VOICES (4K)",
+    "director": "翁德雷·普罗瓦兹尼克",
+    "countryOrRegion": "捷克,斯洛伐克",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_1pnw1cm",
+    "titleCn": "破晓微光",
+    "titleOriginal": "FIRST LIGHT",
+    "director": "詹姆斯·J·罗宾逊",
+    "countryOrRegion": "澳大利亚,菲律宾",
+    "durationMin": 118
+  },
+  {
+    "filmUid": "film_1c50fve",
+    "titleCn": "奇南客栈",
+    "titleOriginal": "KY NAM'S INN",
+    "director": "黎光",
+    "countryOrRegion": "越南",
+    "durationMin": 140
+  },
+  {
+    "filmUid": "film_1vvlzko",
+    "titleCn": "起程之日 (4K)",
+    "titleOriginal": "LEAVE ONE DAY (4K)",
+    "director": "艾米莉・博宁",
+    "countryOrRegion": "法国",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_4xtyrm",
+    "titleCn": "前路无光",
+    "titleOriginal": "NO GOOD IN SIGHT: A STORY",
+    "director": "阿里比·穆库舍夫",
+    "countryOrRegion": "哈萨克斯坦",
+    "durationMin": 90
+  },
+  {
+    "filmUid": "film_1tbymun",
+    "titleCn": "蔷薇修剪术 (4K)",
+    "titleOriginal": "ROSEBUSH PRUNING (4K)",
+    "director": "卡里姆·埃诺兹",
+    "countryOrRegion": "意大利,德国,英国,西班牙",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_nvzhhf",
+    "titleCn": "情迷亚历山大",
+    "titleOriginal": "ALEXANDRIA…WHY？",
+    "director": "尤瑟夫·夏因",
+    "countryOrRegion": "埃及,阿尔及利亚",
+    "durationMin": 131
+  },
+  {
+    "filmUid": "film_1syrzrp",
+    "titleCn": "请记得我",
+    "titleOriginal": "KEEP ME IN MIND",
+    "director": "阿尔贝托·帕尔米耶罗",
+    "countryOrRegion": "意大利",
+    "durationMin": 78
+  },
+  {
+    "filmUid": "film_1s0a1rw",
+    "titleCn": "秋天年鉴",
+    "titleOriginal": "ALMANAC OF FALL",
+    "director": "贝拉·塔尔",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 121
+  },
+  {
+    "filmUid": "film_18jig2c",
+    "titleCn": "球迷",
+    "titleOriginal": "FOOTBALL FANS",
+    "director": "徐昌霖",
+    "countryOrRegion": "中国",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_66upln",
+    "titleCn": "燃烧吧！爸爸",
+    "titleOriginal": "THE GREAT SKULL",
+    "director": "刘潇阳",
+    "countryOrRegion": "中国",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_1tgccm3",
+    "titleCn": "热带雨",
+    "titleOriginal": "WET SEASON",
+    "director": "陈哲艺",
+    "countryOrRegion": "新加坡,中国台湾",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_1ee5hl",
+    "titleCn": "热情如火 (4K)",
+    "titleOriginal": "SOME LIKE IT HOT (4K)",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 123
+  },
+  {
+    "filmUid": "film_fgh53p",
+    "titleCn": "人工智能",
+    "titleOriginal": "A.I. ARTIFICIAL INTELLIGENCE",
+    "director": "史蒂文·斯皮尔伯格",
+    "countryOrRegion": "美国",
+    "durationMin": 146
+  },
+  {
+    "filmUid": "film_scf2ad",
+    "titleCn": "日光之下 (4K)",
+    "titleOriginal": "HEAR THE YELLOW (4K)",
+    "director": "巴努·斯瓦哲",
+    "countryOrRegion": "土耳其",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_b8cedn",
+    "titleCn": "荣耀嘻哈 (4K)",
+    "titleOriginal": "BADAK (4K)",
+    "director": "莱罕·哈利姆",
+    "countryOrRegion": "新加坡,马来西亚",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_e3hotc",
+    "titleCn": "如果鸽子变成黄金",
+    "titleOriginal": "IF PIGEONS TURNED TO GOLD",
+    "director": "佩帕·卢博亚茨基",
+    "countryOrRegion": "捷克",
+    "durationMin": 113
+  },
+  {
+    "filmUid": "film_x1teh0",
+    "titleCn": "若昂·萨拉维扎真人短片合集",
+    "titleOriginal": "João Salaviza SHORT FILM COLLECTION",
+    "director": "若昂·萨拉维扎",
+    "countryOrRegion": "葡萄牙",
+    "durationMin": 104
+  },
+  {
+    "filmUid": "film_13ggs9b",
+    "titleCn": "撒旦探戈 (4K)",
+    "titleOriginal": "SÁTÁNTANGÓ (4K)",
+    "director": "贝拉·塔尔",
+    "countryOrRegion": "匈牙利,德国,瑞士",
+    "durationMin": 440
+  },
+  {
+    "filmUid": "film_1xipqqc",
+    "titleCn": "三级警戒 (4K)",
+    "titleOriginal": "CODE 3 (4K)",
+    "director": "克里斯托弗·莱昂内",
+    "countryOrRegion": "美国",
+    "durationMin": 100
+  },
+  {
+    "filmUid": "film_49m012",
+    "titleCn": "三声再见 (4K)",
+    "titleOriginal": "THREE GOODBYES (4K)",
+    "director": "伊莎贝尔·科赛特",
+    "countryOrRegion": "意大利,西班牙",
+    "durationMin": 123
+  },
+  {
+    "filmUid": "film_zr071k",
+    "titleCn": "三条QUEEN (4K)",
+    "titleOriginal": "THREE OF A KIND (4K)",
+    "director": "夏洛特·布罗德哈根",
+    "countryOrRegion": "丹麦",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_1mi4joe",
+    "titleCn": "杀手蝴蝶梦 (4K)",
+    "titleOriginal": "MY HEART IS THAT ETERNAL ROSE (4K)",
+    "director": "谭家明",
+    "countryOrRegion": "中国香港",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_8mrpqp",
+    "titleCn": "沙丘 (IMAX/4K) & 沙丘 2 (IMAX/4K)",
+    "titleOriginal": "DUNE (IMAX/4K) & DUNE: PART TWO (IMAX/4K)",
+    "director": "丹尼斯·维伦纽瓦",
+    "countryOrRegion": "美国",
+    "durationMin": 352
+  },
+  {
+    "filmUid": "film_1piac71",
+    "titleCn": "沙之城市 (4K)",
+    "titleOriginal": "SAND CITY (4K)",
+    "director": "马赫德·哈桑",
+    "countryOrRegion": "孟加拉国",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_1oqgoy5",
+    "titleCn": "山谷里的战斗",
+    "titleOriginal": "THE BLAZING SUN",
+    "director": "尤瑟夫·夏因",
+    "countryOrRegion": "埃及",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_n5ff07",
+    "titleCn": "山中来客 (4K)",
+    "titleOriginal": "STRANGERS IN THE MOUNTAIN (4K)",
+    "director": "万波",
+    "countryOrRegion": "中国",
+    "durationMin": 109
+  },
+  {
+    "filmUid": "film_ype7t6",
+    "titleCn": "上帝不会帮忙",
+    "titleOriginal": "GOD WILL NOT HELP",
+    "director": "哈娜·贾西克",
+    "countryOrRegion": "克罗地亚,意大利,罗马尼亚",
+    "durationMin": 137
+  },
+  {
+    "filmUid": "film_1xftsgc",
+    "titleCn": "神奇动物：邓布利多之谜 (4K)",
+    "titleOriginal": "FANTASTIC BEASTS: THE SECRETS OF DUMBLEDORE (4K)",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 143
+  },
+  {
+    "filmUid": "film_24i0vm",
+    "titleCn": "神奇动物：格林德沃之罪 (3D)",
+    "titleOriginal": "FANTASTIC BEASTS: THE CRIMES OF GRINDELWALD (3D)",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 134
+  },
+  {
+    "filmUid": "film_k5e6js",
+    "titleCn": "神奇动物在哪里 (3D)",
+    "titleOriginal": "FANTASTIC BEASTS AND WHERE TO FIND THEM (3D)",
+    "director": "大卫·叶茨",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 133
+  },
+  {
+    "filmUid": "film_1kykuup",
+    "titleCn": "生活多美好 (4K)",
+    "titleOriginal": "IT'S A WONDERFUL LIFE (4K)",
+    "director": "弗兰克·卡普拉",
+    "countryOrRegion": "美国",
+    "durationMin": 131
+  },
+  {
+    "filmUid": "film_1ciua07",
+    "titleCn": "生日快乐",
+    "titleOriginal": "HAPPY BIRTHDAY",
+    "director": "萨拉·戈赫尔",
+    "countryOrRegion": "埃及",
+    "durationMin": 92
+  },
+  {
+    "filmUid": "film_1b72266",
+    "titleCn": "圣诞女士竞选记",
+    "titleOriginal": "ELECTING MS SANTA",
+    "director": "莱莎·拉兹梅里察",
+    "countryOrRegion": "摩尔多瓦",
+    "durationMin": 96
+  },
+  {
+    "filmUid": "film_tpdtos",
+    "titleCn": "圣玛丽矿镇谜案",
+    "titleOriginal": "CONRAD & CRAB - IDIOTIC GEMS",
+    "director": "克劳德·施密茨",
+    "countryOrRegion": "比利时",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_kn46fc",
+    "titleCn": "失去的周末",
+    "titleOriginal": "THE LOST WEEKEND",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 101
+  },
+  {
+    "filmUid": "film_1hwv8aw",
+    "titleCn": "失重",
+    "titleOriginal": "WEIGHTLESS",
+    "director": "艾米莉·塔隆",
+    "countryOrRegion": "丹麦",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1p7nkyj",
+    "titleCn": "时间之主 (4K)",
+    "titleOriginal": "THE MASTERS OF TIME (4K)",
+    "director": "阿内·拉鲁",
+    "countryOrRegion": "法国",
+    "durationMin": 80
+  },
+  {
+    "filmUid": "film_1ji2rq3",
+    "titleCn": "世界的主人",
+    "titleOriginal": "THE WORLD OF LOVE",
+    "director": "尹佳恩",
+    "countryOrRegion": "韩国",
+    "durationMin": 119
+  },
+  {
+    "filmUid": "film_1q38rzq",
+    "titleCn": "噬草者 (4K)",
+    "titleOriginal": "THE WEED EATERS (4K)",
+    "director": "卡勒姆・德夫林",
+    "countryOrRegion": "新西兰",
+    "durationMin": 81
+  },
+  {
+    "filmUid": "film_1c1iv4n",
+    "titleCn": "疏散",
+    "titleOriginal": "EVACUATION",
+    "director": "法尔哈特・沙里波夫",
+    "countryOrRegion": "哈萨克斯坦",
+    "durationMin": 82
+  },
+  {
+    "filmUid": "film_ebundx",
+    "titleCn": "双重赔偿 (4K)",
+    "titleOriginal": "DOUBLE INDEMNITY (4K)",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_1jcjkvh",
+    "titleCn": "双重人格",
+    "titleOriginal": "THE DOUBLE",
+    "director": "理查德·艾欧阿德",
+    "countryOrRegion": "英国",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_1rdgsz3",
+    "titleCn": "四个春天",
+    "titleOriginal": "FOUR SPRINGS",
+    "director": "陆庆屹",
+    "countryOrRegion": "中国",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_1blm9b0",
+    "titleCn": "四减三",
+    "titleOriginal": "FOUR MINUS THREE",
+    "director": "阿德里安·戈伊金格",
+    "countryOrRegion": "奥地利",
+    "durationMin": 121
+  },
+  {
+    "filmUid": "film_jdj2f5",
+    "titleCn": "搜索者（4K）",
+    "titleOriginal": "THE SEARCHERS (4K)",
+    "director": "约翰·福特",
+    "countryOrRegion": "美国",
+    "durationMin": 119
+  },
+  {
+    "filmUid": "film_15wqdry",
+    "titleCn": "苏霍 (4K)",
+    "titleOriginal": "SUJO (4K)",
+    "director": "费尔南达·瓦拉德斯, 阿斯特丽德·隆德罗",
+    "countryOrRegion": "墨西哥,美国,法国",
+    "durationMin": 128
+  },
+  {
+    "filmUid": "film_1yclbd9",
+    "titleCn": "宿敌",
+    "titleOriginal": "ENEMY",
+    "director": "丹尼斯·维伦纽瓦",
+    "countryOrRegion": "加拿大,西班牙,法国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_ykhomu",
+    "titleCn": "她的时光机 (4K)",
+    "titleOriginal": "THE FABULOUS TIME MACHINE (4K)",
+    "director": "伊丽莎·卡帕",
+    "countryOrRegion": "巴西",
+    "durationMin": 73
+  },
+  {
+    "filmUid": "film_1fiyuf1",
+    "titleCn": "她回来的那天",
+    "titleOriginal": "THE DAY SHE RETURNS",
+    "director": "洪常秀",
+    "countryOrRegion": "韩国",
+    "durationMin": 85
+  },
+  {
+    "filmUid": "film_f2vn7d",
+    "titleCn": "她们的狂想曲 (4K)",
+    "titleOriginal": "THE MISERABLE MOTHER (4K)",
+    "director": "苏珊娜·海因里希",
+    "countryOrRegion": "德国,法国",
+    "durationMin": 82
+  },
+  {
+    "filmUid": "film_j4vqcq",
+    "titleCn": "桃色公寓 (4K)",
+    "titleOriginal": "THE APARTMENT (4K)",
+    "director": "比利·怀尔德",
+    "countryOrRegion": "美国",
+    "durationMin": 126
+  },
+  {
+    "filmUid": "film_qryuq5",
+    "titleCn": "特鲁瓦格罗餐厅 (4K)",
+    "titleOriginal": "MENUS-PLAISIRS—LES TROISGROS (4K)",
+    "director": "弗雷德里克·怀斯曼",
+    "countryOrRegion": "法国,美国",
+    "durationMin": 240
+  },
+  {
+    "filmUid": "film_1c4ih6g",
+    "titleCn": "提提卡失序记事 (4K)",
+    "titleOriginal": "TITICUT FOLLIES (4K)",
+    "director": "弗雷德里克·怀斯曼",
+    "countryOrRegion": "美国",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_1guf2xx",
+    "titleCn": "鹈鹕的故事",
+    "titleOriginal": "STORM BOY",
+    "director": "亨利·萨夫兰",
+    "countryOrRegion": "澳大利亚",
+    "durationMin": 89
+  },
+  {
+    "filmUid": "film_1syl0gc",
+    "titleCn": "天堂的孩子",
+    "titleOriginal": "CHILDREN OF PARADISE",
+    "director": "马塞尔·卡尔内",
+    "countryOrRegion": "法国",
+    "durationMin": 190
+  },
+  {
+    "filmUid": "film_1jv9zme",
+    "titleCn": "天仙配 (4K)",
+    "titleOriginal": "MARRIAGE OF THE FAIRY PRINCESS (4K)",
+    "director": "石挥",
+    "countryOrRegion": "中国",
+    "durationMin": 101
+  },
+  {
+    "filmUid": "film_fntc69",
+    "titleCn": "铁路的白蔷薇 (4K)",
+    "titleOriginal": "THE WHEEL (4K)",
+    "director": "阿贝尔·冈斯",
+    "countryOrRegion": "法国",
+    "durationMin": 417
+  },
+  {
+    "filmUid": "film_1thpu35",
+    "titleCn": "童梦如鸢 (4K)",
+    "titleOriginal": "GUGU'S WORLD (4K)",
+    "director": "阿伦·戴伯通",
+    "countryOrRegion": "巴西",
+    "durationMin": 92
+  },
+  {
+    "filmUid": "film_efvlq8",
+    "titleCn": "头号玩家 (IMAX 3D/4K)",
+    "titleOriginal": "READY PLAYER ONE (IMAX 3D/4K)",
+    "director": "史蒂文·斯皮尔伯格",
+    "countryOrRegion": "美国",
+    "durationMin": 141
+  },
+  {
+    "filmUid": "film_178s5cy",
+    "titleCn": "投诉编号713317",
+    "titleOriginal": "COMPLAINT NO. 713317",
+    "director": "亚瑟·沙菲",
+    "countryOrRegion": "埃及",
+    "durationMin": 82
+  },
+  {
+    "filmUid": "film_19xxu9f",
+    "titleCn": "晚餐",
+    "titleOriginal": "THE DINNER",
+    "director": "曼努埃尔·戈麦斯·佩雷拉",
+    "countryOrRegion": "西班牙,法国",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_1iqvhzn",
+    "titleCn": "亡命警探",
+    "titleOriginal": "A LOOSE END",
+    "director": "丹尼尔·亨德尔",
+    "countryOrRegion": "乌拉圭,阿根廷,西班牙",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_n8ns77",
+    "titleCn": "网红宝贝我是谁 (4K)",
+    "titleOriginal": "BABYSTAR (4K)",
+    "director": "约沙·邦加德",
+    "countryOrRegion": "德国",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_17dt370",
+    "titleCn": "忘恩负义之人 (4K)",
+    "titleOriginal": "UNGRATEFUL BEINGS (4K)",
+    "director": "奥尔默·欧默祖",
+    "countryOrRegion": "捷克",
+    "durationMin": 111
+  },
+  {
+    "filmUid": "film_1mnaeb5",
+    "titleCn": "忘梦洞 (IMAX 3D/4K)",
+    "titleOriginal": "CAVE OF FORGOTTEN DREAMS (IMAX 3D/4K)",
+    "director": "沃纳・赫尔佐格",
+    "countryOrRegion": "加拿大,美国,法国,德国,英国",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_ilpgdr",
+    "titleCn": "危情蜻蜓 (4K)",
+    "titleOriginal": "DRAGONFLY (4K)",
+    "director": "保罗·安德鲁·威廉姆斯",
+    "countryOrRegion": "英国,新加坡",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_zi7bfk",
+    "titleCn": "危情十日 (4K)",
+    "titleOriginal": "MISERY (4K)",
+    "director": "罗伯·莱纳",
+    "countryOrRegion": "美国",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_q3b3bc",
+    "titleCn": "微光女孩",
+    "titleOriginal": "ILUMINADA",
+    "director": "尼古拉斯·林孔·吉勒",
+    "countryOrRegion": "比利时",
+    "durationMin": 121
+  },
+  {
+    "filmUid": "film_1yhap5i",
+    "titleCn": "微笑村恐怖事件 (4K)",
+    "titleOriginal": "THE HOLY BOY (4K)",
+    "director": "保罗·斯特里波利",
+    "countryOrRegion": "意大利,斯洛文尼亚",
+    "durationMin": 123
+  },
+  {
+    "filmUid": "film_rbrvg0",
+    "titleCn": "温尼伯：希望的种子 (4K)",
+    "titleOriginal": "WINNIPEG, SEEDS OF HOPE (4K)",
+    "director": "贝尼亚特·贝蒂亚, 埃利奥·基罗加",
+    "countryOrRegion": "西班牙,智利,阿根廷",
+    "durationMin": 82
+  },
+  {
+    "filmUid": "film_1ntkyqx",
+    "titleCn": "我的父亲是特工",
+    "titleOriginal": "THE LIVES OF MY FATHER",
+    "director": "马格纳斯·斯卡特沃尔德",
+    "countryOrRegion": "挪威",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_1vobuxo",
+    "titleCn": "我的喜悦夏天",
+    "titleOriginal": "SWEETHEART",
+    "director": "玛格丽塔·斯潘皮纳托",
+    "countryOrRegion": "意大利",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_1ggh9i7",
+    "titleCn": "我理解您的不满",
+    "titleOriginal": "I UNDERSTAND YOUR DISPLEASURE",
+    "director": "基利安·阿曼多·弗里德里希",
+    "countryOrRegion": "德国",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_1kq2ysl",
+    "titleCn": "我们不是陌生人",
+    "titleOriginal": "WE ARE ALL STRANGERS",
+    "director": "陈哲艺",
+    "countryOrRegion": "新加坡",
+    "durationMin": 158
+  },
+  {
+    "filmUid": "film_gl5d20",
+    "titleCn": "我们的土地 (4K)",
+    "titleOriginal": "LANDMARKS (4K)",
+    "director": "卢奎西亚·马特尔",
+    "countryOrRegion": "阿根廷,美国,法国,墨西哥,荷兰,丹麦",
+    "durationMin": 124
+  },
+  {
+    "filmUid": "film_zw31s6",
+    "titleCn": "我们是伯利恒 (4K)",
+    "titleOriginal": "BELÉN (4K)",
+    "director": "多洛蕾斯·方齐",
+    "countryOrRegion": "阿根廷",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_1qxes78",
+    "titleCn": "我是布莱克",
+    "titleOriginal": "I, DANIEL BLAKE",
+    "director": "肯·洛奇",
+    "countryOrRegion": "英国,法国,比利时",
+    "durationMin": 101
+  },
+  {
+    "filmUid": "film_1cshe9i",
+    "titleCn": "我住在凡尔赛的日子",
+    "titleOriginal": "MY LIFE IN VERSAILLES",
+    "director": "克莱曼斯·马德琳-佩德里亚特, 纳撒尼尔·利米",
+    "countryOrRegion": "法国",
+    "durationMin": 82
+  },
+  {
+    "filmUid": "film_1dqsbuo",
+    "titleCn": "我最后的家宴",
+    "titleOriginal": "MY OWN LAST SUPPER",
+    "director": "伊斯梅尔·巴斯贝斯",
+    "countryOrRegion": "印度尼西亚",
+    "durationMin": 116
+  },
+  {
+    "filmUid": "film_1bcehy1",
+    "titleCn": "屋顶",
+    "titleOriginal": "THE ROOF",
+    "director": "维托里奥·德西卡",
+    "countryOrRegion": "意大利,法国",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1maambq",
+    "titleCn": "钨 (4K)",
+    "titleOriginal": "WOLFRAM (4K)",
+    "director": "沃威克·桑顿",
+    "countryOrRegion": "澳大利亚",
+    "durationMin": 102
+  },
+  {
+    "filmUid": "film_abbu0v",
+    "titleCn": "无界之环 (4K)",
+    "titleOriginal": "STRAIGHT CIRCLE (4K)",
+    "director": "奥斯卡·哈德森",
+    "countryOrRegion": "英国,美国",
+    "durationMin": 108
+  },
+  {
+    "filmUid": "film_136l4su",
+    "titleCn": "无可奈何 (4K)",
+    "titleOriginal": "NO OTHER CHOICE (4K)",
+    "director": "朴赞郁",
+    "countryOrRegion": "韩国",
+    "durationMin": 139
+  },
+  {
+    "filmUid": "film_vcsp78",
+    "titleCn": "无可奈何 (DOLBY VISION/4K)",
+    "titleOriginal": "NO OTHER CHOICE (DOLBY VISION/4K)",
+    "director": "朴赞郁",
+    "countryOrRegion": "韩国",
+    "durationMin": 139
+  },
+  {
+    "filmUid": "film_1dngp2y",
+    "titleCn": "无名",
+    "titleOriginal": "HIDDEN BLADE",
+    "director": "程耳",
+    "countryOrRegion": "中国",
+    "durationMin": 128
+  },
+  {
+    "filmUid": "film_edrrj5",
+    "titleCn": "无人看见的夜晚",
+    "titleOriginal": "NIGHT OF BLINDNESS",
+    "director": "雷斯·塞里克",
+    "countryOrRegion": "土耳其,德国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_xl816n",
+    "titleCn": "无痛凯恩 (DOLBY VISION/4K)",
+    "titleOriginal": "NOVOCAINE (DOLBY VISION/4K)",
+    "director": "丹·伯克, 罗伯特·奥尔森",
+    "countryOrRegion": "美国",
+    "durationMin": 110
+  },
+  {
+    "filmUid": "film_1l0i3w5",
+    "titleCn": "无欲之人",
+    "titleOriginal": "NO HARD FEELINGS",
+    "director": "刘诗川",
+    "countryOrRegion": "中国",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_jrqraa",
+    "titleCn": "无罪的巫师",
+    "titleOriginal": "INNOCENT SORCERERS",
+    "director": "安杰伊・瓦伊达",
+    "countryOrRegion": "波兰",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_zdudxb",
+    "titleCn": "五战挂科钉牌王 (4K)",
+    "titleOriginal": "IN WHICH ANNIE GIVES IT THOSE ONES (4K)",
+    "director": "普拉迪普·克里申",
+    "countryOrRegion": "印度",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_y6lrsb",
+    "titleCn": "西厢记（昆曲）",
+    "titleOriginal": "THE ROMANCE OF THE WESTERN CHAMBER",
+    "director": "崔晓东",
+    "countryOrRegion": "中国",
+    "durationMin": 110
+  },
+  {
+    "filmUid": "film_1ajn3xw",
+    "titleCn": "下水道",
+    "titleOriginal": "CANAL",
+    "director": "安杰伊・瓦伊达",
+    "countryOrRegion": "波兰",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_1jqyw50",
+    "titleCn": "夏日躁动 (4K)",
+    "titleOriginal": "SUMMER BEATS (4K)",
+    "director": "丽丝·阿科卡, 罗曼·格雷特",
+    "countryOrRegion": "法国",
+    "durationMin": 112
+  },
+  {
+    "filmUid": "film_hz89fn",
+    "titleCn": "现实回望 (XR)",
+    "titleOriginal": "REALITY LOOKS BACK (XR)",
+    "director": "安妮·耶佩森, 奥米德·扎雷",
+    "countryOrRegion": "丹麦,美国",
+    "durationMin": 21
+  },
+  {
+    "filmUid": "film_ux47nl",
+    "titleCn": "小芭舒 (4K)",
+    "titleOriginal": "BASHU, THE LITTLE STRANGER (4K)",
+    "director": "巴赫拉姆·拜扎伊",
+    "countryOrRegion": "伊朗",
+    "durationMin": 122
+  },
+  {
+    "filmUid": "film_1ysqi9w",
+    "titleCn": "小洞天",
+    "titleOriginal": "ANOTHER GREEN WORLD",
+    "director": "王柯静",
+    "countryOrRegion": "中国",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_8znvgq",
+    "titleCn": "小孩与鹰",
+    "titleOriginal": "KES",
+    "director": "",
+    "countryOrRegion": "英国",
+    "durationMin": 111
+  },
+  {
+    "filmUid": "film_go4dx2",
+    "titleCn": "小戒指",
+    "titleOriginal": "THE LITTLE RING",
+    "director": "乔美",
+    "countryOrRegion": "中国",
+    "durationMin": 93
+  },
+  {
+    "filmUid": "film_136qy4z",
+    "titleCn": "小小得月楼",
+    "titleOriginal": "THE TINY DEYUE LOU RESTAURANT",
+    "director": "卢萍",
+    "countryOrRegion": "中国",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_19ix0b6",
+    "titleCn": "小羊肖恩2：末日农场",
+    "titleOriginal": "A SHAUN THE SHEEP MOVIE: FARMAGEDDON",
+    "director": "威尔·比彻, 理查德·费兰",
+    "countryOrRegion": "英国,法国",
+    "durationMin": 87
+  },
+  {
+    "filmUid": "film_vf9bcj",
+    "titleCn": "心犬相随",
+    "titleOriginal": "GOHAN",
+    "director": "查亚诺普·布恩帕拉科布, 纳塔吾·彭皮里亚, 阿塔·汉瓦迪",
+    "countryOrRegion": "泰国",
+    "durationMin": 141
+  },
+  {
+    "filmUid": "film_q50oma",
+    "titleCn": "新不了情 (4K)",
+    "titleOriginal": "ENDLESS LOVE (4K)",
+    "director": "尔冬升",
+    "countryOrRegion": "中国香港",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_45721f",
+    "titleCn": "新凯旋门",
+    "titleOriginal": "THE GREAT ARCH",
+    "director": "史蒂芬·德穆斯提耶",
+    "countryOrRegion": "法国,丹麦",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_7vyqub",
+    "titleCn": "新浪潮",
+    "titleOriginal": "NOUVELLE VAGUE",
+    "director": "理查德·林克莱特",
+    "countryOrRegion": "法国,美国",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_12kbfwd",
+    "titleCn": "新钱游戏 (4K)",
+    "titleOriginal": "NEW MONEY (4K)",
+    "director": "雷恩·兰努",
+    "countryOrRegion": "爱沙尼亚",
+    "durationMin": 101
+  },
+  {
+    "filmUid": "film_1ucuoje",
+    "titleCn": "星辰时刻",
+    "titleOriginal": "HOUR OF THE STAR",
+    "director": "苏珊娜·阿马拉尔",
+    "countryOrRegion": "巴西",
+    "durationMin": 98
+  },
+  {
+    "filmUid": "film_1gyz0lt",
+    "titleCn": "凶器 (IMAX/4K)",
+    "titleOriginal": "WEAPONS (IMAX/4K)",
+    "director": "扎克·克雷格",
+    "countryOrRegion": "美国",
+    "durationMin": 130
+  },
+  {
+    "filmUid": "film_99shin",
+    "titleCn": "匈牙利婚礼 (4K)",
+    "titleOriginal": "HUNGARIAN WEDDING (4K)",
+    "director": "凯尔·萨巴",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_bk5zvt",
+    "titleCn": "绚烂一刻 (4K)",
+    "titleOriginal": "THE MOMENT (4K)",
+    "director": "艾丹·扎米里",
+    "countryOrRegion": "美国",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_18gkrnu",
+    "titleCn": "血色机库 (4K)",
+    "titleOriginal": "THE RED HANGAR (4K)",
+    "director": "胡安·巴勃罗·萨利亚托",
+    "countryOrRegion": "智利",
+    "durationMin": 83
+  },
+  {
+    "filmUid": "film_uhzh2e",
+    "titleCn": "寻找薇薇安·迈尔",
+    "titleOriginal": "FINDING VIVIAN MAIER",
+    "director": "约翰·马卢夫, 查理·西斯科尔",
+    "countryOrRegion": "美国",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_fkm7l7",
+    "titleCn": "摇滚万万岁2 (4K)",
+    "titleOriginal": "SPINAL TAP II: THE END CONTINUES (4K)",
+    "director": "罗伯·莱纳",
+    "countryOrRegion": "美国",
+    "durationMin": 84
+  },
+  {
+    "filmUid": "film_zwinn7",
+    "titleCn": "一代人",
+    "titleOriginal": "A GENERATION",
+    "director": "安杰伊・瓦伊达",
+    "countryOrRegion": "波兰",
+    "durationMin": 89
+  },
+  {
+    "filmUid": "film_16i7pk2",
+    "titleCn": "一个悲伤而美丽的世界",
+    "titleOriginal": "A SAD AND BEAUTIFUL WORLD",
+    "director": "西里尔·阿里斯",
+    "countryOrRegion": "黎巴嫩",
+    "durationMin": 110
+  },
+  {
+    "filmUid": "film_gzh6dv",
+    "titleCn": "一个部门的诞生",
+    "titleOriginal": "DOG DAY EVENING",
+    "director": "麦天枢",
+    "countryOrRegion": "中国内地,中国香港",
+    "durationMin": 109
+  },
+  {
+    "filmUid": "film_rxx979",
+    "titleCn": "一个和八个",
+    "titleOriginal": "ONE AND EIGHT",
+    "director": "张军钊",
+    "countryOrRegion": "中国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_1i32q34",
+    "titleCn": "一个夜晚与三个夏天",
+    "titleOriginal": "LINKA LINKA",
+    "director": "岗珍",
+    "countryOrRegion": "中国",
+    "durationMin": 100
+  },
+  {
+    "filmUid": "film_1x33hnu",
+    "titleCn": "一切可售",
+    "titleOriginal": "EVERYTHING FOR SALE",
+    "director": "安杰伊・瓦伊达",
+    "countryOrRegion": "波兰",
+    "durationMin": 100
+  },
+  {
+    "filmUid": "film_1oc6nw7",
+    "titleCn": "遗忘的记忆",
+    "titleOriginal": "MEMORY OF THE FORGOTTEN",
+    "director": "哈维尔・埃斯帕达",
+    "countryOrRegion": "西班牙,墨西哥,美国",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_10hr3h8",
+    "titleCn": "遗愿清单",
+    "titleOriginal": "THE BUCKET LIST",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_1fpj29q",
+    "titleCn": "以救赎之名",
+    "titleOriginal": "SALVATION",
+    "director": "埃敏·阿尔柏",
+    "countryOrRegion": "土耳其",
+    "durationMin": 120
+  },
+  {
+    "filmUid": "film_1i6lkm4",
+    "titleCn": "亦吾亦舞",
+    "titleOriginal": "IN-I IN MOTION",
+    "director": "朱丽叶·比诺什",
+    "countryOrRegion": "法国",
+    "durationMin": 126
+  },
+  {
+    "filmUid": "film_18l4sww",
+    "titleCn": "异乡人",
+    "titleOriginal": "THE OUTSIDER",
+    "director": "贝拉·塔尔",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 129
+  },
+  {
+    "filmUid": "film_w2w1jh",
+    "titleCn": "意外以外",
+    "titleOriginal": "THE FOG OF FATE",
+    "director": "陶明",
+    "countryOrRegion": "中国",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_ek85k7",
+    "titleCn": "隐形女士",
+    "titleOriginal": "LADY",
+    "director": "塞缪尔·亚伯拉罕斯",
+    "countryOrRegion": "英国",
+    "durationMin": 96
+  },
+  {
+    "filmUid": "film_195zpku",
+    "titleCn": "印度",
+    "titleOriginal": "INDIA: MATRI BHUMI",
+    "director": "罗伯托·罗西里尼",
+    "countryOrRegion": "意大利,法国",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_1prfncy",
+    "titleCn": "英国病人",
+    "titleOriginal": "THE ENGLISH PATIENT",
+    "director": "安东尼·明格拉",
+    "countryOrRegion": "美国,英国",
+    "durationMin": 162
+  },
+  {
+    "filmUid": "film_dgjyqd",
+    "titleCn": "影院灵缘",
+    "titleOriginal": "BECOMING HUMAN",
+    "director": "李坡连",
+    "countryOrRegion": "柬埔寨",
+    "durationMin": 99
+  },
+  {
+    "filmUid": "film_6wiym5",
+    "titleCn": "永远的特里斯坦岛 (4K)",
+    "titleOriginal": "TRISTAN FOREVER (4K)",
+    "director": "托拜厄斯·诺伊尔, 洛兰·博纳多 （联合导演）",
+    "countryOrRegion": "瑞士",
+    "durationMin": 91
+  },
+  {
+    "filmUid": "film_1tqnf4g",
+    "titleCn": "尤妮的婚途",
+    "titleOriginal": "YUNI",
+    "director": "卡米拉·安迪妮",
+    "countryOrRegion": "印度尼西亚,新加坡,法国",
+    "durationMin": 96
+  },
+  {
+    "filmUid": "film_gvf9cp",
+    "titleCn": "与吕美特同行的夏天",
+    "titleOriginal": "SINDEY LUMET'S BIRTHDAY",
+    "director": "劳尔·盖达罗夫",
+    "countryOrRegion": "俄罗斯",
+    "durationMin": 88
+  },
+  {
+    "filmUid": "film_175zu0f",
+    "titleCn": "与王生活的男人",
+    "titleOriginal": "THE KING'S WARDEN",
+    "director": "张恒准",
+    "countryOrRegion": "韩国",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_1p8nsr9",
+    "titleCn": "语文的滋味",
+    "titleOriginal": "HER FIRST TASTE",
+    "director": "龚依文",
+    "countryOrRegion": "中国",
+    "durationMin": 107
+  },
+  {
+    "filmUid": "film_4eu8xs",
+    "titleCn": "原始星球 (4K)",
+    "titleOriginal": "FANTASTIC PLANET (4K)",
+    "director": "阿内·拉鲁",
+    "countryOrRegion": "法国",
+    "durationMin": 72
+  },
+  {
+    "filmUid": "film_6yy3wn",
+    "titleCn": "云雀",
+    "titleOriginal": "SKYLARK",
+    "director": "纳尔吉扎・多蒂耶娃",
+    "countryOrRegion": "吉尔吉斯斯坦",
+    "durationMin": 86
+  },
+  {
+    "filmUid": "film_orokzj",
+    "titleCn": "诈死",
+    "titleOriginal": "DIYA",
+    "director": "阿希尔・罗纳伊穆",
+    "countryOrRegion": "乍得,法国,德国",
+    "durationMin": 97
+  },
+  {
+    "filmUid": "film_1oapybs",
+    "titleCn": "战火",
+    "titleOriginal": "PAISAN",
+    "director": "罗伯托·罗西里尼",
+    "countryOrRegion": "意大利",
+    "durationMin": 126
+  },
+  {
+    "filmUid": "film_8urhfh",
+    "titleCn": "战栗空间 (4K)",
+    "titleOriginal": "PANIC ROOM (4K)",
+    "director": "大卫·芬奇",
+    "countryOrRegion": "美国",
+    "durationMin": 112
+  },
+  {
+    "filmUid": "film_1ldyrvk",
+    "titleCn": "张杰 未•LIVE -「开往1982」世界巡回演唱会北京鸟巢站 (XR)",
+    "titleOriginal": "Jason Zhang FUTURE·LIVE-Leave For 1982 World Tour - BIRD'S NEST IMMERSIVE CONCERT (XR)",
+    "director": "",
+    "countryOrRegion": "中国",
+    "durationMin": 40
+  },
+  {
+    "filmUid": "film_17lmpv5",
+    "titleCn": "折翼母亲",
+    "titleOriginal": "LADYBIRD LADYBIRD",
+    "director": "肯·洛奇",
+    "countryOrRegion": "英国",
+    "durationMin": 103
+  },
+  {
+    "filmUid": "film_pvm7qm",
+    "titleCn": "拯救地球 (4K)",
+    "titleOriginal": "BUGONIA (4K)",
+    "director": "欧格斯·兰斯莫斯",
+    "countryOrRegion": "美国",
+    "durationMin": 119
+  },
+  {
+    "filmUid": "film_qlbzfk",
+    "titleCn": "纸盒藏迷",
+    "titleOriginal": "SECRET IN THE BOX",
+    "director": "谭广源",
+    "countryOrRegion": "中国内地,中国香港",
+    "durationMin": 128
+  },
+  {
+    "filmUid": "film_hinc5m",
+    "titleCn": "智取威虎山",
+    "titleOriginal": "THE TAKING OF TIGER MOUNTAIN",
+    "director": "徐克",
+    "countryOrRegion": "中国内地,中国香港",
+    "durationMin": 143
+  },
+  {
+    "filmUid": "film_loo65o",
+    "titleCn": "中国乒乓之绝地反击",
+    "titleOriginal": "PING PONG: THE TRIUMPH",
+    "director": "邓超, 俞白眉",
+    "countryOrRegion": "中国",
+    "durationMin": 138
+  },
+  {
+    "filmUid": "film_1ibffl9",
+    "titleCn": "重制 (4K)",
+    "titleOriginal": "REMAKE (4K)",
+    "director": "罗斯·麦克艾威",
+    "countryOrRegion": "美国",
+    "durationMin": 117
+  },
+  {
+    "filmUid": "film_14vv18d",
+    "titleCn": "珠峰黑暗 (4K)",
+    "titleOriginal": "EVEREST DARK (4K)",
+    "director": "杰雷米・瓦特",
+    "countryOrRegion": "加拿大",
+    "durationMin": 90
+  },
+  {
+    "filmUid": "film_1sk2gc",
+    "titleCn": "追忆华年",
+    "titleOriginal": "A FACE TO BE LOVED",
+    "director": "安杰莉卡·鲁菲耶",
+    "countryOrRegion": "瑞典,挪威",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_1qcneng",
+    "titleCn": "总统班底 (4K)",
+    "titleOriginal": "ALL THE PRESIDENT’S MEN (4K)",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 139
+  },
+  {
+    "filmUid": "film_h1034o",
+    "titleCn": "总统的蛋糕 (4K)",
+    "titleOriginal": "THE PRESIDENT’S CAKE (4K)",
+    "director": "哈桑·哈迪",
+    "countryOrRegion": "伊拉克,美国,卡塔尔",
+    "durationMin": 106
+  },
+  {
+    "filmUid": "film_142xkys",
+    "titleCn": "走出非洲 (4K)",
+    "titleOriginal": "OUT OF AFRICA (4K)",
+    "director": "",
+    "countryOrRegion": "美国",
+    "durationMin": 161
+  },
+  {
+    "filmUid": "film_53sqwd",
+    "titleCn": "足球少女玛丽亚 (4K)",
+    "titleOriginal": "MARIA VITÓRIA (4K)",
+    "director": "马里奥·帕特罗西尼奥",
+    "countryOrRegion": "葡萄牙",
+    "durationMin": 114
+  },
+  {
+    "filmUid": "film_1k97i9n",
+    "titleCn": "诅咒 (4K)",
+    "titleOriginal": "DAMNATION (4K)",
+    "director": "贝拉·塔尔",
+    "countryOrRegion": "匈牙利",
+    "durationMin": 121
+  },
+  {
+    "filmUid": "film_as3ukr",
+    "titleCn": "最后的KPI",
+    "titleOriginal": "HUMAN RESOURCE",
+    "director": "纳瓦彭·坦荣瓜塔纳利",
+    "countryOrRegion": "泰国",
+    "durationMin": 122
+  },
+  {
+    "filmUid": "film_6wdj58",
+    "titleCn": "最后之熊",
+    "titleOriginal": "BEARHUNTING",
+    "director": "彼得·迈斯特",
+    "countryOrRegion": "德国",
+    "durationMin": 95
+  },
+  {
+    "filmUid": "film_129ctoo",
+    "titleCn": "罪与罚",
+    "titleOriginal": "CRIME AND PUNISHMENT",
+    "director": "阿基·考里斯马基",
+    "countryOrRegion": "芬兰",
+    "durationMin": 94
+  },
+  {
+    "filmUid": "film_olpqt2",
+    "titleCn": "UFO离奇命案",
+    "titleOriginal": "UNIDENTIFIED MURDER",
+    "director": "郭家禧, 李振杰",
+    "countryOrRegion": "中国香港",
+    "durationMin": 87
+  }
+]

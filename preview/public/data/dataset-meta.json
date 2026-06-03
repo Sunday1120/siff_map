@@ -1,12 +1,12 @@
 {
-  "datasetName": "上海国际电影节影院地图数据",
+  "datasetName": "第28届上海国际电影节排片表",
   "festivalYear": 2026,
-  "sourceFile": "静态影院数据",
-  "generatedAt": "2026-05-28T17:41:59.158Z",
-  "rowCount": 0,
-  "filmCount": 0,
-  "cinemaCount": 52,
-  "scheduleCount": 0,
+  "sourceFile": "第28届上海国际电影节排片表(1).xlsx",
+  "generatedAt": "2026-06-03T12:12:22.204Z",
+  "rowCount": 1576,
+  "filmCount": 367,
+  "cinemaCount": 44,
+  "scheduleCount": 1576,
   "errorCount": 0,
-  "warningCount": 0
+  "warningCount": 1
 }

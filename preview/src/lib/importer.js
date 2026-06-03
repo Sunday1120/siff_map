@@ -73,6 +73,19 @@ function getCell(row, columnMap, key) {
   return String(row[columnMap[key]] ?? "").trim();
 }
 
+function findDatasetName(rows, sourceFile, headerIndex) {
+  const titlePattern = /第\s*\d+\s*届上海国际电影节排片表/;
+  const candidates = [
+    ...rows.slice(0, Math.max(0, headerIndex)).flat(),
+    sourceFile,
+  ];
+  for (const value of candidates) {
+    const match = String(value ?? "").match(titlePattern);
+    if (match) return match[0].replace(/\s+/g, "");
+  }
+  return "上海国际电影节排片表";
+}
+
 function isMeeting(value) {
   const text = String(value ?? "").trim();
   return text === "★" || text === "是" || text.toLowerCase() === "yes" || text.includes("见面");
@@ -200,7 +213,7 @@ export function buildStaticDataset({ rows, cinemas, festivalYear = 2026, sourceF
   }));
 
   const meta = {
-    datasetName: "第27届上海国际电影节排片表",
+    datasetName: findDatasetName(rows, sourceFile, headerIndex),
     festivalYear,
     sourceFile,
     generatedAt: new Date().toISOString(),
