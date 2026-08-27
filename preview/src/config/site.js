@@ -1,6 +1,7 @@
 export const siteConfig = {
   name: "上影节观影地图",
   authorName: "上影节观影地图",
+  homepageUrl: "https://zhoutian.day/",
   updatedFallback: "2026-06-13",
   xiaohongshuImagePath: "images/小红书.jpg",
   wechatQrImagePath: "images/公众号.png",

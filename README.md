@@ -4,6 +4,14 @@
 
 [在线访问](https://sunday1120.github.io/siff_map/)
 
+[个人主页](https://zhoutian.day/) · [项目介绍](https://zhoutian.day/projects/siff-map)
+
+## 个人主页接入
+
+2026-08-27 补充个人主页入口：主站首页、项目列表与介绍页提供“打开地图”，在新标签页打开现有 GitHub Pages 地址；地图各功能页的页脚提供“返回个人主页”，地址由 `preview/src/config/site.js` 的 `homepageUrl` 统一维护。
+
+两边代码需要分别发布后生效。本阶段不改域名，不迁移想看清单，不增加主站账号或数据库依赖。项目介绍中的数据年份与更新时间应随数据发布复核。
+
 ![桌面端地图与排片](preview/screenshots/desktop.png)
 
 ## 项目说明

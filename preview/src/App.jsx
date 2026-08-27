@@ -723,6 +723,7 @@ function Footer({ meta }) {
         <div>
           <p className="font-medium text-[#f2cf65]">{siteConfig.name}｜数据更新时间：{meta?.generatedAt ? formatShanghaiDate(meta.generatedAt) : siteConfig.updatedFallback}</p>
           <p className="mt-1 max-w-3xl text-[#c8ddd8]">{siteConfig.disclaimer}</p>
+          <a href={siteConfig.homepageUrl} className="mt-2 inline-flex min-h-11 items-center text-[#f2cf65] underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f2cf65]">← 返回个人主页</a>
         </div>
         <div className="flex flex-wrap gap-3">
           <button onClick={() => setModal("xiaohongshu")} className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[#e4c66c] px-4 py-2 font-medium transition hover:bg-[#e4c66c] hover:text-[#241914]"><QrCode className="h-4 w-4" />小红书</button>
